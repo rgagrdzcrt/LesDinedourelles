@@ -810,5 +810,33 @@
   "firstSeen": "2026-01-21",
   "goneOn": "2026-11-26",
   "days": 309
+ },
+ {
+  "id": "257169535397",
+  "title": "Bol creux en faïence Portanier",
+  "price": 750.0,
+  "currency": "EUR",
+  "category": "Art",
+  "subcategory": "Objets du XXe, récents",
+  "cat": "Céramique et faïence",
+  "sub": "Vallauris et céramistes du XXe",
+  "image": "https://i.ebayimg.com/images/g/NSkAAeSwwYBole3-/s-l1600.jpg",
+  "firstSeen": "2025-10-22",
+  "goneOn": "2026-11-28",
+  "days": 402
+ },
+ {
+  "id": "256778803175",
+  "title": "Terre Cuite Sud Américaine",
+  "price": 80.0,
+  "currency": "EUR",
+  "category": "Art",
+  "subcategory": "Arts, objets ethniques",
+  "cat": "Céramique et faïence",
+  "sub": "Grès, terre cuite et céramique",
+  "image": "https://i.ebayimg.com/images/g/RqcAAOSw8GxngThw/s-l1600.jpg",
+  "firstSeen": "2025-01-10",
+  "goneOn": "2026-11-28",
+  "days": 687
  }
 ]
