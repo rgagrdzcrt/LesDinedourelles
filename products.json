@@ -2,7 +2,7 @@
  "shop": "Les Dinedourelles",
  "seller": "lesdinedourelles",
  "storeUrl": "https://www.ebay.fr/str/lesdinedourelles",
- "updated": "2026-11-28T20:12:57+00:00",
+ "updated": "2026-11-29T07:37:09+00:00",
  "cat_en": {
   "1ère guerre mondiale 14-18": "World War I, 1914–1918",
   "Absinthe, cuillère": "Absinthe, spoon",
@@ -7909,6 +7909,42 @@
    "page": "objet/carafe-jose-cire-royo-257169537571.html"
   },
   {
+   "id": "257169535397",
+   "title": "Bol creux en faïence Portanier",
+   "price": 750.0,
+   "currency": "EUR",
+   "condition": "",
+   "category": "Art",
+   "subcategory": "Objets du XXe, récents",
+   "images": [
+    "https://i.ebayimg.com/images/g/NSkAAeSwwYBole3-/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/5pwAAeSwT9Fole4Q/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/spwAAeSwWepole39/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/9F0AAeSwDdhole4L/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/8v8AAeSwUGpole3~/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/flwAAeSwQPVole4L/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/2U8AAeSwst9ole4Q/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/JlAAAeSwXbRole4Q/s-l1600.jpg"
+   ],
+   "url": "https://www.ebay.fr/itm/257169535397?hash=item3be07fb1a5:g:NSkAAeSwwYBole3-",
+   "location": "FR",
+   "listed": "2025-10-22T16:15:01.000Z",
+   "firstSeen": "2025-10-22",
+   "aspects": [
+    [
+     "Matière",
+     "Faïence"
+    ]
+   ],
+   "description": "Bol creux en faïence de Gilbert Portanier en parfait état. Poids : 1230grammes Dimensions : 31cm de diamètre par 9cm de hauteur",
+   "title_en": "Portanier earthenware bowl",
+   "description_en": "A deep earthenware bowl by Gilbert Portanier in perfect condition. Weight: 1,230 grams. Dimensions: 31 cm in diameter by 9 cm in height",
+   "tr_src": "3879889ba91d",
+   "cat": "Céramique et faïence",
+   "sub": "Vallauris et céramistes du XXe",
+   "page": "objet/bol-creux-en-faience-portanier-257169535397.html"
+  },
+  {
    "id": "257146574152",
    "title": "Ancien « Casse-tête » Luba, Congo, Début 20eme",
    "price": 260.0,
@@ -11634,6 +11670,46 @@
    "cat": "Luminaires et bougeoirs",
    "sub": "Lampes",
    "page": "objet/ancienne-lampe-a-huile-256778810052.html"
+  },
+  {
+   "id": "256778803175",
+   "title": "Terre Cuite Sud Américaine",
+   "price": 80.0,
+   "currency": "EUR",
+   "condition": "",
+   "category": "Art",
+   "subcategory": "Arts, objets ethniques",
+   "images": [
+    "https://i.ebayimg.com/images/g/RqcAAOSw8GxngThw/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/H3gAAOSw8UFngThx/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/8WEAAOSw1aRngThy/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/gjwAAOSwLhZngThz/s-l1600.jpg"
+   ],
+   "url": "https://www.ebay.fr/itm/256778803175?hash=item3bc93597e7:g:RqcAAOSw8GxngThw",
+   "location": "FR",
+   "listed": "2025-01-10T15:18:41.000Z",
+   "firstSeen": "2025-01-10",
+   "aspects": [
+    [
+     "Matière",
+     "Terre cuite"
+    ],
+    [
+     "Origine",
+     "Amériques"
+    ],
+    [
+     "Période",
+     "XIXème et avant"
+    ]
+   ],
+   "description": "Terre Cuite Sud Américaine. Pré colombienne probablement",
+   "title_en": "South American Terracotta",
+   "description_en": "South American Terracotta. Probably Pre-Columbian",
+   "tr_src": "ce030c55c2da",
+   "cat": "Céramique et faïence",
+   "sub": "Grès, terre cuite et céramique",
+   "page": "objet/terre-cuite-sud-americaine-256778803175.html"
   },
   {
    "id": "256731567155",
