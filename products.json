@@ -2,7 +2,7 @@
  "shop": "Les Dinedourelles",
  "seller": "lesdinedourelles",
  "storeUrl": "https://www.ebay.fr/str/lesdinedourelles",
- "updated": "2026-11-30T08:34:54+00:00",
+ "updated": "2026-12-01T02:22:30+00:00",
  "cat_en": {
   "1ère guerre mondiale 14-18": "World War I, 1914–1918",
   "Absinthe, cuillère": "Absinthe, spoon",
@@ -2175,49 +2175,6 @@
    "page": "objet/sculpture-contemporaine-fanjoux-257396012635.html"
   },
   {
-   "id": "257396012450",
-   "title": "Huile sur toile surréaliste - Serge Carré",
-   "price": 399.0,
-   "currency": "EUR",
-   "condition": "",
-   "category": "Art",
-   "subcategory": "Peintures",
-   "images": [
-    "https://i.ebayimg.com/images/g/8MAAAeSwD6NpcNS1/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/IZcAAeSwXP5pcNS1/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/EpsAAeSwymNpcNS1/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/G4IAAeSwmLZpcNS1/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/FIQAAeSwgadpcNS2/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/1CsAAeSwAHxpcNS2/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/IHAAAeSwlrppcNS2/s-l1600.jpg"
-   ],
-   "url": "https://www.ebay.fr/itm/257396012450?hash=item3bedff75a2:g:8MAAAeSwD6NpcNS1",
-   "location": "FR",
-   "listed": "2026-03-21T18:15:01.000Z",
-   "firstSeen": "2026-03-21",
-   "aspects": [
-    [
-     "Type",
-     "Huile"
-    ],
-    [
-     "Caractéristiques",
-     "Sur toile"
-    ],
-    [
-     "Genre",
-     "Surréalisme"
-    ]
-   ],
-   "description": "Huile sur toile surréaliste - Serge Carré et son certificat d’authenticité. Nom du tableau : « Nature morte à la silhouette » Poids 1,6 kilo Dimensions 54*45cm",
-   "title_en": "Surrealist Oil on Canvas - Serge Carré",
-   "description_en": "Surrealist oil on canvas—Serge Carré, with certificate of authenticity. Title of the painting: “Still Life with a Silhouette.” Weight: 1.6 kilograms. Dimensions: 54 × 45 cm",
-   "tr_src": "3ff6974a14d6",
-   "cat": "Tableaux et dessins",
-   "sub": "Peintures",
-   "page": "objet/huile-sur-toile-surrealiste-serge-carre-257396012450.html"
-  },
-  {
    "id": "257396011131",
    "title": "Bracelet africain en bronze",
    "price": 199.0,
@@ -3955,35 +3912,6 @@
    "page": "objet/bracelet-berbere-en-argent-richement-decore-257350939804.html"
   },
   {
-   "id": "257350939401",
-   "title": "Paire de ciseau argent à raisins de table 19eme",
-   "price": 90.0,
-   "currency": "EUR",
-   "condition": "",
-   "category": "Art",
-   "subcategory": "Objets du XIXe et avant",
-   "images": [
-    "https://i.ebayimg.com/images/g/~KgAAeSwsoNpQsJr/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/bAAAAeSwl1JpQsJr/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/7JEAAeSwlitpQsJr/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/vokAAeSwcXppQsJr/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/G4IAAeSwae5pQsJs/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/1b8AAeSwv3JpQsLN/s-l1600.jpg"
-   ],
-   "url": "https://www.ebay.fr/itm/257350939401?hash=item3beb4fb309:g:~KgAAeSwsoNpQsJr",
-   "location": "FR",
-   "listed": "2026-02-17T17:15:01.000Z",
-   "firstSeen": "2026-02-17",
-   "aspects": [],
-   "description": "Paire de ciseau en argent à raisins de table 19eme. Poids 60g Dimensions 17*5cm",
-   "title_en": "Pair of 19th-century silver table grape shears",
-   "description_en": "Pair of 19th-century silver table grape shears. Weight: 60 g. Dimensions: 17 × 5 cm",
-   "tr_src": "385318b10391",
-   "cat": "Arts de la table",
-   "sub": "Ustensiles et vaisselle anciens",
-   "page": "objet/paire-de-ciseau-argent-a-raisins-de-table-19eme-257350939401.html"
-  },
-  {
    "id": "257350937841",
    "title": "Sculpture encrier en pierre de lard chinois",
    "price": 109.0,
@@ -4616,44 +4544,6 @@
    "page": "objet/petit-miroir-a-pied-marocain-257330338759.html"
   },
   {
-   "id": "257330339103",
-   "title": "Sculpture carpe koï en bois",
-   "price": 700.0,
-   "currency": "EUR",
-   "condition": "",
-   "category": "Art",
-   "subcategory": "Sculptures, statues",
-   "images": [
-    "https://i.ebayimg.com/images/g/dGEAAeSwr6FpBdYt/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/cF8AAeSwfe9pBdYu/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/dAYAAeSw3ttpBdYu/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/jrIAAeSwV41pBdYu/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/eccAAeSwS~5pBdYv/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/p28AAeSwtmNpBdYv/s-l1600.jpg"
-   ],
-   "url": "https://www.ebay.fr/itm/257330339103?hash=item3bea155d1f:g:dGEAAeSwr6FpBdYt",
-   "location": "FR",
-   "listed": "2026-02-07T16:45:01.000Z",
-   "firstSeen": "2026-02-07",
-   "aspects": [
-    [
-     "Matière",
-     "Bois"
-    ],
-    [
-     "Type",
-     "Sculpture"
-    ]
-   ],
-   "description": "Sculpture carpe koï en bois. Sculpture signée Alain Rancoul. Très bon état. Poids 2,7 kilos Dimensions 68*25*25cm",
-   "title_en": "Wooden Koi Carp Sculpture",
-   "description_en": "Wooden koi carp sculpture. Sculpture signed by Alain Rancoul. In very good condition. Weight: 2.7 kilograms. Dimensions: 68 × 25 × 25 cm",
-   "tr_src": "1662a0ee5e42",
-   "cat": "Sculptures et bronzes",
-   "sub": "Bois sculpté",
-   "page": "objet/sculpture-carpe-koi-en-bois-257330339103.html"
-  },
-  {
    "id": "257330337141",
    "title": "Masque africain Lega",
    "price": 269.0,
@@ -4757,42 +4647,6 @@
    "cat": "Cabinet de curiosités",
    "sub": "Art religieux",
    "page": "objet/benitier-en-faience-19eme-257330333521.html"
-  },
-  {
-   "id": "257330331857",
-   "title": "Cloche en Bronze 19eme",
-   "price": 99.0,
-   "currency": "EUR",
-   "condition": "",
-   "category": "Art",
-   "subcategory": "Objets du XIXe et avant",
-   "images": [
-    "https://i.ebayimg.com/images/g/05EAAeSwgYJpBeVQ/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/cTEAAeSwPsZpBeVQ/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/tMUAAeSwXp5pBeVQ/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/1ZcAAeSw5FNpBeVQ/s-l1600.jpg"
-   ],
-   "url": "https://www.ebay.fr/itm/257330331857?hash=item3bea1540d1:g:05EAAeSwgYJpBeVQ",
-   "location": "FR",
-   "listed": "2026-02-05T17:30:01.000Z",
-   "firstSeen": "2026-02-05",
-   "aspects": [
-    [
-     "Matière",
-     "Bronze"
-    ],
-    [
-     "Sous-type",
-     "Cloche"
-    ]
-   ],
-   "description": "Cloche en bronze 19eme. Poids 1,3 kilos Dimensions 17*10*10cm",
-   "title_en": "19th-Century Bronze Bell",
-   "description_en": "19th-century bronze bell. Weight: 1.3 kilograms. Dimensions: 17 × 10 × 10 cm",
-   "tr_src": "4894675f362d",
-   "cat": "Sculptures et bronzes",
-   "sub": "Bronzes et régules",
-   "page": "objet/cloche-en-bronze-19eme-257330331857.html"
   },
   {
    "id": "257330326040",
@@ -4972,43 +4826,6 @@
    "cat": "Tableaux et dessins",
    "sub": "Peintures",
    "page": "objet/petite-nature-morte-bel-encadrement-257330324990.html"
-  },
-  {
-   "id": "257330322803",
-   "title": "Sculpture Aigle noir style Art Déco",
-   "price": 1100.0,
-   "currency": "EUR",
-   "condition": "",
-   "category": "Art",
-   "subcategory": "Sculptures, statues",
-   "images": [
-    "https://i.ebayimg.com/images/g/qZEAAeSwHrppBdLS/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/aqYAAeSwGIBpBdLT/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/hfEAAeSweWlpBdLT/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/7uAAAeSwHeJpBdLT/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/EtAAAeSwG~hpb3oX/s-l1600.jpg"
-   ],
-   "url": "https://www.ebay.fr/itm/257330322803?hash=item3bea151d73:g:qZEAAeSwHrppBdLS",
-   "location": "FR",
-   "listed": "2026-02-02T17:30:01.000Z",
-   "firstSeen": "2026-02-02",
-   "aspects": [
-    [
-     "Type",
-     "Sculpture"
-    ],
-    [
-     "Caractéristiques",
-     "Signée"
-    ]
-   ],
-   "description": "Sculpture représentant un Aigle noire signée Alain Rancoul. Dans un stylet art Déco. Sculpté dans une boule de bowling. Léger accident (cf. Photo) Poids : 6-7 kilos Dimensions : 22cm de diamètre",
-   "title_en": "Art Deco-Style Black Eagle Sculpture",
-   "description_en": "Sculpture depicting a black eagle, signed by Alain Rancoul. In the Art Deco style. Carved from a bowling ball. Slight damage (see photo). Weight: 6–7 kilograms. Dimensions: 22 cm in diameter",
-   "tr_src": "3215f5d10006",
-   "cat": "Sculptures et bronzes",
-   "sub": "Bois sculpté",
-   "page": "objet/sculpture-aigle-noir-style-art-deco-257330322803.html"
   },
   {
    "id": "257316897593",
@@ -5411,37 +5228,6 @@
    "cat": "Asie et Orient",
    "sub": "Inde, Tibet et Népal",
    "page": "objet/masque-nepal-elephant-257305150883.html"
-  },
-  {
-   "id": "257305150226",
-   "title": "6 gobelets en métal argenté",
-   "price": 99.0,
-   "currency": "EUR",
-   "condition": "",
-   "category": "Art",
-   "subcategory": "Objets du XXe, récents",
-   "images": [
-    "https://i.ebayimg.com/images/g/t-gAAeSwVZVpDdG1/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/-d4AAeSwyJxpDdG1/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/aGMAAeSwsVtpDdG1/s-l1600.jpg"
-   ],
-   "url": "https://www.ebay.fr/itm/257305150226?hash=item3be8950312:g:t-gAAeSwVZVpDdG1",
-   "location": "FR",
-   "listed": "2026-01-28T17:30:01.000Z",
-   "firstSeen": "2026-01-28",
-   "aspects": [
-    [
-     "Matière",
-     "Métal argenté"
-    ]
-   ],
-   "description": "6 gobelets en métal argenté début 20 eme en très bon état général. Poids 1,2 kilo Dimensions 11*8*8cm",
-   "title_en": "6 silver-colored metal cups",
-   "description_en": "6 silver-plated metal cups from the early 20th century in very good overall condition. Weight: 1.2 kilograms. Dimensions: 11 × 8 × 8 cm",
-   "tr_src": "5752b4222df5",
-   "cat": "Arts de la table",
-   "sub": "Ustensiles et vaisselle anciens",
-   "page": "objet/6-gobelets-en-metal-argente-257305150226.html"
   },
   {
    "id": "257305148864",
@@ -7723,43 +7509,6 @@
    "page": "objet/marmite-19eme-en-cuivre-257245086045.html"
   },
   {
-   "id": "257245085041",
-   "title": "Boîte à poudre 19eme en cristal",
-   "price": 69.0,
-   "currency": "EUR",
-   "condition": "",
-   "category": "Art",
-   "subcategory": "Objets du XIXe et avant",
-   "images": [
-    "https://i.ebayimg.com/images/g/Dh8AAeSw~l9pFelx/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/hhQAAeSwuTRpFelw/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/GfcAAeSw-iJpFelx/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/JuEAAeSwXHdpFelw/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/ftgAAeSwPMBpFelx/s-l1600.jpg"
-   ],
-   "url": "https://www.ebay.fr/itm/257245085041?hash=item3be5007d71:g:Dh8AAeSw~l9pFelx",
-   "location": "FR",
-   "listed": "2025-12-05T19:15:01.000Z",
-   "firstSeen": "2025-12-05",
-   "aspects": [
-    [
-     "Matière",
-     "Cristal"
-    ],
-    [
-     "Sous-type",
-     "Boîte"
-    ]
-   ],
-   "description": "Boîte à poudre 19eme en Cristal en très bon état. Poids 280g Dimensions 6*8*8cm",
-   "title_en": "19th-century crystal powder box",
-   "description_en": "19th-century crystal powder box in very good condition. Weight: 280 g. Dimensions: 6 × 8 × 8 cm",
-   "tr_src": "60223504133e",
-   "cat": "Verre et cristal",
-   "sub": "Carafes, flacons et verres",
-   "page": "objet/boite-a-poudre-19eme-en-cristal-257245085041.html"
-  },
-  {
    "id": "257245083454",
    "title": "Carafe à liqueur en verre gravé",
    "price": 99.0,
@@ -9206,35 +8955,6 @@
    "page": "objet/sculpture-terre-cuite-claude-parent-saura-2014-257100840129.html"
   },
   {
-   "id": "257100839628",
-   "title": "Louche à lait Marocaine XXeme",
-   "price": 149.0,
-   "currency": "EUR",
-   "condition": "",
-   "category": "Art",
-   "subcategory": "Objets du XXe, récents",
-   "images": [
-    "https://i.ebayimg.com/images/g/PAQAAeSwOfNomxSe/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/39gAAeSwEhNomxSe/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/3qkAAeSwl~RomxSe/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/ygYAAeSwXJhomxSe/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/u6MAAeSwB~ZomxSf/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/4-EAAeSwUpBomxSf/s-l1600.jpg"
-   ],
-   "url": "https://www.ebay.fr/itm/257100839628?hash=item3bdc677acc:g:PAQAAeSwOfNomxSe",
-   "location": "FR",
-   "listed": "2025-09-12T16:45:01.000Z",
-   "firstSeen": "2025-09-12",
-   "aspects": [],
-   "description": "Louche à lait Marocaine XXeme. En très bel état avec une jolie patine. Poids : 600 grammes Dimensions : 31*16*10cm",
-   "title_en": "20th-Century Moroccan Milk Ladle",
-   "description_en": "20th-century Moroccan milk ladle. In excellent condition with a lovely patina. Weight: 600 grams. Dimensions: 31 x 16 x 10 cm",
-   "tr_src": "8b9ae9915819",
-   "cat": "Asie et Orient",
-   "sub": "Maghreb et Orient",
-   "page": "objet/louche-a-lait-marocaine-xxeme-257100839628.html"
-  },
-  {
    "id": "257100838940",
    "title": "Tulipier en bois",
    "price": 79.0,
@@ -10440,36 +10160,6 @@
    "cat": "Cabinet de curiosités",
    "sub": "Art religieux",
    "page": "objet/ancien-crucifix-xixeme-257034362307.html"
-  },
-  {
-   "id": "257034359632",
-   "title": "Toile Serge Carré",
-   "price": 870.0,
-   "currency": "EUR",
-   "condition": "",
-   "category": "Art",
-   "subcategory": "Peintures",
-   "images": [
-    "https://i.ebayimg.com/images/g/QXYAAeSw9HVoXBs3/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/5acAAeSwvgNoXBs3/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/dBcAAeSwnTJoXBs3/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/1twAAeSwIZRoXBs3/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/L0EAAeSwUYpoXBs3/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/l88AAeSwu-FoXBs3/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/kmYAAeSwlvZoXBs4/s-l1600.jpg"
-   ],
-   "url": "https://www.ebay.fr/itm/257034359632?hash=item3bd8711350:g:QXYAAeSw9HVoXBs3",
-   "location": "FR",
-   "listed": "2025-07-26T09:35:01.000Z",
-   "firstSeen": "2025-07-26",
-   "aspects": [],
-   "description": "Peinture surréaliste signée par Serge Carré. Dimension : 46*34cm",
-   "title_en": "Serge Square Canvas",
-   "description_en": "Surrealist painting signed by Serge Carré. Dimensions: 46 x 34 cm",
-   "tr_src": "5946b8ed6125",
-   "cat": "Tableaux et dessins",
-   "sub": "Peintures",
-   "page": "objet/toile-serge-carre-257034359632.html"
   },
   {
    "id": "257034357681",
