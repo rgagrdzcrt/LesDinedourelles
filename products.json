@@ -2,7 +2,7 @@
  "shop": "Les Dinedourelles",
  "seller": "lesdinedourelles",
  "storeUrl": "https://www.ebay.fr/str/lesdinedourelles",
- "updated": "2026-12-02T02:49:05+00:00",
+ "updated": "2026-12-03T07:37:28+00:00",
  "cat_en": {
   "1ère guerre mondiale 14-18": "World War I, 1914–1918",
   "Absinthe, cuillère": "Absinthe, spoon",
@@ -8250,39 +8250,6 @@
    "page": "objet/statuette-senoufo-debut-20eme-257146573919.html"
   },
   {
-   "id": "257112284918",
-   "title": "Tableau en soie 19ème, Femme à l’enfant",
-   "price": 340.0,
-   "currency": "EUR",
-   "condition": "",
-   "category": "Art",
-   "subcategory": "Peintures, émaux",
-   "images": [
-    "https://i.ebayimg.com/images/g/l1sAAeSwffdolwxN/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/QzsAAeSwDKBolwxS/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/XfkAAeSwqr1olwxR/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/tAgAAeSwyzFolwxQ/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/fcsAAeSwsI9olwxQ/s-l1600.jpg"
-   ],
-   "url": "https://www.ebay.fr/itm/257112284918?hash=item3bdd161ef6:g:l1sAAeSwffdolwxN",
-   "location": "FR",
-   "listed": "2025-09-27T17:00:01.000Z",
-   "firstSeen": "2025-09-27",
-   "aspects": [
-    [
-     "Thème",
-     "Enfant"
-    ]
-   ],
-   "description": "Tableau en soie 19ème, Femme à l’enfant et son encadrement. Dimensions : 28*22cm Poids : 1 kilo",
-   "title_en": "19th-century silk painting, Woman with a Child",
-   "description_en": "19th-century silk painting, “Woman with Child,” and its frame. Dimensions: 28 × 22 cm. Weight: 1 kilogram",
-   "tr_src": "7404ad4ae975",
-   "cat": "Tableaux et dessins",
-   "sub": "Peintures",
-   "page": "objet/tableau-en-soie-19eme-femme-a-l-enfant-257112284918.html"
-  },
-  {
    "id": "257112285417",
    "title": "Pot masaï en bois",
    "price": 140.0,
@@ -8314,6 +8281,39 @@
    "cat": "Arts d'Afrique",
    "sub": "Objets rituels et du quotidien",
    "page": "objet/pot-masai-en-bois-257112285417.html"
+  },
+  {
+   "id": "257112284918",
+   "title": "Tableau en soie 19ème, Femme à l’enfant",
+   "price": 340.0,
+   "currency": "EUR",
+   "condition": "",
+   "category": "Art",
+   "subcategory": "Peintures, émaux",
+   "images": [
+    "https://i.ebayimg.com/images/g/l1sAAeSwffdolwxN/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/QzsAAeSwDKBolwxS/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/XfkAAeSwqr1olwxR/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/tAgAAeSwyzFolwxQ/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/fcsAAeSwsI9olwxQ/s-l1600.jpg"
+   ],
+   "url": "https://www.ebay.fr/itm/257112284918?hash=item3bdd161ef6:g:l1sAAeSwffdolwxN",
+   "location": "FR",
+   "listed": "2025-09-27T17:00:01.000Z",
+   "firstSeen": "2025-09-27",
+   "aspects": [
+    [
+     "Thème",
+     "Enfant"
+    ]
+   ],
+   "description": "Tableau en soie 19ème, Femme à l’enfant et son encadrement. Dimensions : 28*22cm Poids : 1 kilo",
+   "title_en": "19th-century silk painting, Woman with a Child",
+   "description_en": "19th-century silk painting, “Woman with Child,” and its frame. Dimensions: 28 × 22 cm. Weight: 1 kilogram",
+   "tr_src": "7404ad4ae975",
+   "cat": "Tableaux et dessins",
+   "sub": "Peintures",
+   "page": "objet/tableau-en-soie-19eme-femme-a-l-enfant-257112284918.html"
   },
   {
    "id": "257112284637",
