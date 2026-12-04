@@ -2,7 +2,7 @@
  "shop": "Les Dinedourelles",
  "seller": "lesdinedourelles",
  "storeUrl": "https://www.ebay.fr/str/lesdinedourelles",
- "updated": "2026-12-04T07:59:52+00:00",
+ "updated": "2026-12-04T20:56:11+00:00",
  "cat_en": {
   "1ère guerre mondiale 14-18": "World War I, 1914–1918",
   "Absinthe, cuillère": "Absinthe, spoon",
@@ -11362,46 +11362,6 @@
    "page": "objet/ancienne-lampe-a-huile-256778810052.html"
   },
   {
-   "id": "256778803175",
-   "title": "Terre Cuite Sud Américaine",
-   "price": 80.0,
-   "currency": "EUR",
-   "condition": "",
-   "category": "Art",
-   "subcategory": "Arts, objets ethniques",
-   "images": [
-    "https://i.ebayimg.com/images/g/RqcAAOSw8GxngThw/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/H3gAAOSw8UFngThx/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/8WEAAOSw1aRngThy/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/gjwAAOSwLhZngThz/s-l1600.jpg"
-   ],
-   "url": "https://www.ebay.fr/itm/256778803175?hash=item3bc93597e7:g:RqcAAOSw8GxngThw",
-   "location": "FR",
-   "listed": "2025-01-10T15:18:41.000Z",
-   "firstSeen": "2025-01-10",
-   "aspects": [
-    [
-     "Matière",
-     "Terre cuite"
-    ],
-    [
-     "Origine",
-     "Amériques"
-    ],
-    [
-     "Période",
-     "XIXème et avant"
-    ]
-   ],
-   "description": "Terre Cuite Sud Américaine. Pré colombienne probablement",
-   "title_en": "South American Terracotta",
-   "description_en": "South American Terracotta. Probably Pre-Columbian",
-   "tr_src": "ce030c55c2da",
-   "cat": "Céramique et faïence",
-   "sub": "Grès, terre cuite et céramique",
-   "page": "objet/terre-cuite-sud-americaine-256778803175.html"
-  },
-  {
    "id": "256731567155",
    "title": "Ancienne Tirelire À Décor Indien",
    "price": 35.0,
@@ -12114,61 +12074,6 @@
    "cat": "Cabinet de curiosités",
    "sub": "Écriture et bureau",
    "page": "objet/encrier-bronze-255088960889.html"
-  },
-  {
-   "id": "255086570579",
-   "title": "Elément d'architecture en demie lune moucharabieh en pierre sculptée Inde",
-   "price": 250.0,
-   "currency": "EUR",
-   "condition": "",
-   "category": "Art",
-   "subcategory": "Autres",
-   "images": [
-    "https://i.ebayimg.com/images/g/hu4AAOSww-tdcmxW/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/m4AAAOSwowxdcmxS/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/IQIAAOSwr4VdcmxZ/s-l1600.jpg"
-   ],
-   "url": "https://www.ebay.fr/itm/255086570579?hash=item3b64582c53:g:hu4AAOSww-tdcmxW",
-   "location": "FR",
-   "listed": "2021-08-10T16:12:40.000Z",
-   "firstSeen": "2021-08-10",
-   "aspects": [
-    [
-     "Sous-type",
-     "Statue, Sculpture"
-    ],
-    [
-     "Style",
-     "19ème"
-    ],
-    [
-     "Période",
-     "XIXème et avant"
-    ],
-    [
-     "Type",
-     "élément d'architecture"
-    ],
-    [
-     "Quantité unitaire",
-     "1"
-    ],
-    [
-     "Matière",
-     "Pierre"
-    ],
-    [
-     "Unité de mesure",
-     "kg"
-    ]
-   ],
-   "description": "Elément d'architecture  en demi lune moucharabieh en pierre sculptée, traces d'anciennes peintures Provenance Inde, 19ème Longueur 43cm, Hauteur 23cm",
-   "title_en": "Half-moon-shaped mashrabiya architectural element made of carved stone from India",
-   "description_en": "Architectural element: half-moon-shaped mashrabiya made of carved stone, with traces of old paint. Origin: India, 19th century. Length: 43 cm, Height: 23 cm",
-   "tr_src": "b75b3f3162e8",
-   "cat": "Asie et Orient",
-   "sub": "Inde, Tibet et Népal",
-   "page": "objet/element-d-architecture-en-demie-lune-moucharabieh-en-pierre-sculptee-i-255086570579.html"
   },
   {
    "id": "255086566864",

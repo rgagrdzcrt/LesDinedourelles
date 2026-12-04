@@ -936,5 +936,19 @@
   "firstSeen": "2025-07-26",
   "goneOn": "2026-12-01",
   "days": 493
+ },
+ {
+  "id": "255086570579",
+  "title": "Elément d'architecture en demie lune moucharabieh en pierre sculptée Inde",
+  "price": 250.0,
+  "currency": "EUR",
+  "category": "Art",
+  "subcategory": "Autres",
+  "cat": "Asie et Orient",
+  "sub": "Inde, Tibet et Népal",
+  "image": "https://i.ebayimg.com/images/g/hu4AAOSww-tdcmxW/s-l1600.jpg",
+  "firstSeen": "2021-08-10",
+  "goneOn": "2026-12-04",
+  "days": 1942
  }
 ]
