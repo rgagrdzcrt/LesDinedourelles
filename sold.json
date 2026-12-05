@@ -950,5 +950,19 @@
   "firstSeen": "2021-08-10",
   "goneOn": "2026-12-04",
   "days": 1942
+ },
+ {
+  "id": "255069981776",
+  "title": "Ancien seau de puit chinois",
+  "price": 250.0,
+  "currency": "EUR",
+  "category": "Art",
+  "subcategory": "Objets du XXe, récents",
+  "cat": "Asie et Orient",
+  "sub": "Chine",
+  "image": "https://i.ebayimg.com/images/g/IFcAAOSw-hBgrRHt/s-l1600.jpg",
+  "firstSeen": "2021-07-28",
+  "goneOn": "2026-12-05",
+  "days": 1956
  }
 ]
