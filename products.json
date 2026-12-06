@@ -2,7 +2,7 @@
  "shop": "Les Dinedourelles",
  "seller": "lesdinedourelles",
  "storeUrl": "https://www.ebay.fr/str/lesdinedourelles",
- "updated": "2026-12-05T20:36:42+00:00",
+ "updated": "2026-12-06T07:42:46+00:00",
  "cat_en": {
   "1ère guerre mondiale 14-18": "World War I, 1914–1918",
   "Absinthe, cuillère": "Absinthe, spoon",
@@ -12836,6 +12836,66 @@
    "cat": "Arts d'Afrique",
    "sub": "Objets rituels et du quotidien",
    "page": "objet/ancienne-monnaie-d-echange-katanga-congo-255069982539.html"
+  },
+  {
+   "id": "255069981776",
+   "title": "Ancien seau de puit chinois",
+   "price": 250.0,
+   "currency": "EUR",
+   "condition": "",
+   "category": "Art",
+   "subcategory": "Objets du XXe, récents",
+   "images": [
+    "https://i.ebayimg.com/images/g/IFcAAOSw-hBgrRHt/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/tR0AAOSwebhgrRHl/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/nRQAAOSweGRgrRHn/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/ZZQAAOSwt5dgrRHp/s-l1600.jpg"
+   ],
+   "url": "https://www.ebay.fr/itm/255069981776?hash=item3b635b0c50:g:IFcAAOSw-hBgrRHt",
+   "location": "FR",
+   "listed": "2021-07-28T20:37:24.000Z",
+   "firstSeen": "2021-07-28",
+   "aspects": [
+    [
+     "Hauteur",
+     "60"
+    ],
+    [
+     "Matière",
+     "Bois"
+    ],
+    [
+     "Origine",
+     "Asie"
+    ],
+    [
+     "Largeur",
+     "55"
+    ],
+    [
+     "Poids",
+     "8 kg"
+    ],
+    [
+     "Quantité unitaire",
+     "1"
+    ],
+    [
+     "Unité de mesure",
+     "kg"
+    ],
+    [
+     "Authenticité",
+     "Original"
+    ]
+   ],
+   "description": "Ancien seau de puit chinois en bois et métal.",
+   "title_en": "Antique Chinese well bucket",
+   "description_en": "Antique Chinese well bucket made of wood and metal.",
+   "tr_src": "3d6dc58de537",
+   "cat": "Asie et Orient",
+   "sub": "Chine",
+   "page": "objet/ancien-seau-de-puit-chinois-255069981776.html"
   },
   {
    "id": "255069981614",
