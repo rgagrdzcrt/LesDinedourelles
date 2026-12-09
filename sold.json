@@ -964,5 +964,19 @@
   "firstSeen": "2021-07-28",
   "goneOn": "2026-12-05",
   "days": 1956
+ },
+ {
+  "id": "255088961778",
+  "title": "coupe en bronze",
+  "price": 180.0,
+  "currency": "EUR",
+  "category": "Art",
+  "subcategory": "Objets du XIXe et avant",
+  "cat": "Sculptures et bronzes",
+  "sub": "Bronzes et régules",
+  "image": "https://i.ebayimg.com/images/g/hBMAAOSwh41apoys/s-l1600.jpg",
+  "firstSeen": "2021-08-12",
+  "goneOn": "2026-12-09",
+  "days": 1945
  }
 ]
