@@ -2,7 +2,7 @@
  "shop": "Les Dinedourelles",
  "seller": "lesdinedourelles",
  "storeUrl": "https://www.ebay.fr/str/lesdinedourelles",
- "updated": "2026-12-09T11:34:44+00:00",
+ "updated": "2026-12-10T03:14:09+00:00",
  "cat_en": {
   "1ère guerre mondiale 14-18": "World War I, 1914–1918",
   "Absinthe, cuillère": "Absinthe, spoon",
@@ -6039,6 +6039,44 @@
    "page": "objet/boite-de-toilette-chinoise-annees-60-257305132091.html"
   },
   {
+   "id": "257305130205",
+   "title": "Panier / jardinière chinois en métal et bronze",
+   "price": 219.0,
+   "currency": "EUR",
+   "condition": "",
+   "category": "Art",
+   "subcategory": "Objets du XXe, récents",
+   "images": [
+    "https://i.ebayimg.com/images/g/lKYAAeSwYFlpOYot/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/4YAAAeSwJcNpOYou/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/ZmMAAeSwCX5pOYot/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/DFIAAeSw7QVpOYou/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/MycAAeSwgIdpOYou/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/EeAAAeSw8~ppOYou/s-l1600.jpg"
+   ],
+   "url": "https://www.ebay.fr/itm/257305130205?hash=item3be894b4dd:g:lKYAAeSwYFlpOYot",
+   "location": "FR",
+   "listed": "2026-01-17T17:00:01.000Z",
+   "firstSeen": "2026-01-17",
+   "aspects": [
+    [
+     "Matière",
+     "Bronze"
+    ],
+    [
+     "Sous-type",
+     "Panier"
+    ]
+   ],
+   "description": "Panier / jardinière chinois en métal et bronze en bon état général. Très joli décor de chien. Un des pied est légèrement tordu, réparation assez facile. Poids 1 kilo Dimensions 26*18*16cm",
+   "title_en": "Chinese metal and bronze basket / planter",
+   "description_en": "Chinese metal and bronze basket/planter in good overall condition. Very pretty dog design. One of the legs is slightly bent, but it’s fairly easy to repair. Weight: 1 kilo. Dimensions: 26 x 18 x 16 cm",
+   "tr_src": "4eff802f8266",
+   "cat": "Asie et Orient",
+   "sub": "Chine",
+   "page": "objet/panier-jardiniere-chinois-en-metal-et-bronze-257305130205.html"
+  },
+  {
    "id": "257305130568",
    "title": "Régule« retour de pêche » avec son pied en coquillage",
    "price": 90.0,
@@ -11959,6 +11997,68 @@
    "cat": "Cabinet de curiosités",
    "sub": "Médecine, sciences et naturalia",
    "page": "objet/ancienne-valise-d-apprentissage-a-la-reanimation-the-breath-of-life-255088966271.html"
+  },
+  {
+   "id": "255088961778",
+   "title": "coupe en bronze",
+   "price": 180.0,
+   "currency": "EUR",
+   "condition": "",
+   "category": "Art",
+   "subcategory": "Objets du XIXe et avant",
+   "images": [
+    "https://i.ebayimg.com/images/g/hBMAAOSwh41apoys/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/jxgAAOSwl7Napoy2/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/XfMAAOSwOJJapoy6/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/USEAAOSwIWxapoy9/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/s0UAAOSwRlhapozA/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/56oAAOSwVzRapozF/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/gsAAAOSwhuxapozN/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/FkAAAOSw7wxapozQ/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/xxIAAOSwGbhapozX/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/iXAAAOSwz09apozi/s-l1600.jpg"
+   ],
+   "url": "https://www.ebay.fr/itm/255088961778?hash=item3b647ca8f2:g:hBMAAOSwh41apoys",
+   "location": "FR",
+   "listed": "2021-08-12T06:42:21.000Z",
+   "firstSeen": "2021-08-12",
+   "aspects": [
+    [
+     "Style",
+     "Antiquité"
+    ],
+    [
+     "Authenticité",
+     "Original"
+    ],
+    [
+     "Origine",
+     "France"
+    ],
+    [
+     "Type",
+     "Objet de vitrine, Décoratif"
+    ],
+    [
+     "Quantité unitaire",
+     "1"
+    ],
+    [
+     "Matière",
+     "Bronze"
+    ],
+    [
+     "Unité de mesure",
+     "Unité"
+    ]
+   ],
+   "description": "Coupe en bronze trés ouvragée,représentant different animaux.",
+   "title_en": "bronze cup",
+   "description_en": "A highly ornate bronze cup depicting various animals.",
+   "tr_src": "13793d416cb4",
+   "cat": "Sculptures et bronzes",
+   "sub": "Bronzes et régules",
+   "page": "objet/coupe-en-bronze-255088961778.html"
   },
   {
    "id": "255088960889",
