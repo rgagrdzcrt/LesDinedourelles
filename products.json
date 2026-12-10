@@ -2,7 +2,7 @@
  "shop": "Les Dinedourelles",
  "seller": "lesdinedourelles",
  "storeUrl": "https://www.ebay.fr/str/lesdinedourelles",
- "updated": "2026-12-10T03:14:09+00:00",
+ "updated": "2026-12-10T22:56:40+00:00",
  "cat_en": {
   "1ère guerre mondiale 14-18": "World War I, 1914–1918",
   "Absinthe, cuillère": "Absinthe, spoon",
@@ -1336,43 +1336,6 @@
    "page": "objet/grande-coupe-lotz-orange-et-noire-art-deco-257537906112.html"
   },
   {
-   "id": "257493062021",
-   "title": "Miroir ovale en fonte de fer, fin 19eme",
-   "price": 280.0,
-   "currency": "EUR",
-   "condition": "",
-   "category": "Art",
-   "subcategory": "Miroirs",
-   "images": [
-    "https://i.ebayimg.com/images/g/sWAAAeSw1Vppx76x/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/ncYAAeSwmFBpx76x/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/VgwAAeSwdU1px76x/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/7WUAAeSwV5dpx76x/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/YYAAAeSwXsFpx76y/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/ubkAAeSwnhhpx76y/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/Y8wAAeSwwetpx76y/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/tLMAAeSwLydpx76y/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/fxUAAeSw8Udpx76z/s-l1600.jpg"
-   ],
-   "url": "https://www.ebay.fr/itm/257493062021?hash=item3bf3c85185:g:sWAAAeSw1Vppx76x",
-   "location": "FR",
-   "listed": "2026-05-17T17:00:01.000Z",
-   "firstSeen": "2026-05-17",
-   "aspects": [
-    [
-     "Forme",
-     "Ovale"
-    ]
-   ],
-   "description": "Miroir ovale en fonte de fer. Très joli modèle. Fin 19eme. Bon état général. 77*46cm 8-10 kilos",
-   "title_en": "Oval cast-iron mirror, late 19th century",
-   "description_en": "Oval cast-iron mirror. Very attractive design. Late 19th century. In good overall condition. 77 x 46 cm, 8–10 kilos",
-   "tr_src": "76c1144ceba5",
-   "cat": "Mobilier et décoration",
-   "sub": "Miroirs",
-   "page": "objet/miroir-ovale-en-fonte-de-fer-fin-19eme-257493062021.html"
-  },
-  {
    "id": "257493062166",
    "title": "Tableau  huile« Nuit Étoilée » , Tucé, École De Cassis",
    "price": 520.0,
@@ -1408,6 +1371,43 @@
    "cat": "Tableaux et dessins",
    "sub": "Peintures",
    "page": "objet/tableau-huile-nuit-etoilee-tuce-ecole-de-cassis-257493062166.html"
+  },
+  {
+   "id": "257493062021",
+   "title": "Miroir ovale en fonte de fer, fin 19eme",
+   "price": 280.0,
+   "currency": "EUR",
+   "condition": "",
+   "category": "Art",
+   "subcategory": "Miroirs",
+   "images": [
+    "https://i.ebayimg.com/images/g/sWAAAeSw1Vppx76x/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/ncYAAeSwmFBpx76x/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/VgwAAeSwdU1px76x/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/7WUAAeSwV5dpx76x/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/YYAAAeSwXsFpx76y/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/ubkAAeSwnhhpx76y/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/Y8wAAeSwwetpx76y/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/tLMAAeSwLydpx76y/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/fxUAAeSw8Udpx76z/s-l1600.jpg"
+   ],
+   "url": "https://www.ebay.fr/itm/257493062021?hash=item3bf3c85185:g:sWAAAeSw1Vppx76x",
+   "location": "FR",
+   "listed": "2026-05-17T17:00:01.000Z",
+   "firstSeen": "2026-05-17",
+   "aspects": [
+    [
+     "Forme",
+     "Ovale"
+    ]
+   ],
+   "description": "Miroir ovale en fonte de fer. Très joli modèle. Fin 19eme. Bon état général. 77*46cm 8-10 kilos",
+   "title_en": "Oval cast-iron mirror, late 19th century",
+   "description_en": "Oval cast-iron mirror. Very attractive design. Late 19th century. In good overall condition. 77 x 46 cm, 8–10 kilos",
+   "tr_src": "76c1144ceba5",
+   "cat": "Mobilier et décoration",
+   "sub": "Miroirs",
+   "page": "objet/miroir-ovale-en-fonte-de-fer-fin-19eme-257493062021.html"
   },
   {
    "id": "257493061891",
