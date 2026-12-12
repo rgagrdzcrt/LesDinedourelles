@@ -2,7 +2,7 @@
  "shop": "Les Dinedourelles",
  "seller": "lesdinedourelles",
  "storeUrl": "https://www.ebay.fr/str/lesdinedourelles",
- "updated": "2026-12-11T15:16:51+00:00",
+ "updated": "2026-12-12T09:41:53+00:00",
  "cat_en": {
   "1ère guerre mondiale 14-18": "World War I, 1914–1918",
   "Absinthe, cuillère": "Absinthe, spoon",
@@ -1336,43 +1336,6 @@
    "page": "objet/grande-coupe-lotz-orange-et-noire-art-deco-257537906112.html"
   },
   {
-   "id": "257493062166",
-   "title": "Tableau  huile« Nuit Étoilée » , Tucé, École De Cassis",
-   "price": 520.0,
-   "currency": "EUR",
-   "condition": "",
-   "category": "Art",
-   "subcategory": "Peintures",
-   "images": [
-    "https://i.ebayimg.com/images/g/QrcAAeSw2Rtpx8uJ/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/zYwAAeSw5ohpx8uJ/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/fUgAAeSwgERpx8uJ/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/qeIAAeSwkcppx8uJ/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/JEgAAeSwXBNpx8uK/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/z1YAAeSwbzppx8uK/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/1WYAAeSwcalpx8uK/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/yGgAAeSwYFxpx8uK/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/BxoAAeSwxbxpx8uK/s-l1600.jpg"
-   ],
-   "url": "https://www.ebay.fr/itm/257493062166?hash=item3bf3c85216:g:QrcAAeSw2Rtpx8uJ",
-   "location": "FR",
-   "listed": "2026-05-17T17:00:01.000Z",
-   "firstSeen": "2026-05-17",
-   "aspects": [
-    [
-     "Type",
-     "Huile"
-    ]
-   ],
-   "description": "Tableau huile sur toile « Nuit Étoilée », Tucé, École De Cassis, 1973. Très belle peinture. 50*61cm Poids 3,3 kilos",
-   "title_en": "Oil painting “Starry Night,” Tucé, École de Cassis",
-   "description_en": "Oil on canvas painting titled “Starry Night,” by Tucé, École De Cassis, 1973. A very beautiful painting. 50 x 61 cm. Weight: 3.3 kilograms",
-   "tr_src": "a600dbdc6a18",
-   "cat": "Tableaux et dessins",
-   "sub": "Peintures",
-   "page": "objet/tableau-huile-nuit-etoilee-tuce-ecole-de-cassis-257493062166.html"
-  },
-  {
    "id": "257493062021",
    "title": "Miroir ovale en fonte de fer, fin 19eme",
    "price": 280.0,
@@ -1408,6 +1371,43 @@
    "cat": "Mobilier et décoration",
    "sub": "Miroirs",
    "page": "objet/miroir-ovale-en-fonte-de-fer-fin-19eme-257493062021.html"
+  },
+  {
+   "id": "257493062166",
+   "title": "Tableau  huile« Nuit Étoilée » , Tucé, École De Cassis",
+   "price": 520.0,
+   "currency": "EUR",
+   "condition": "",
+   "category": "Art",
+   "subcategory": "Peintures",
+   "images": [
+    "https://i.ebayimg.com/images/g/QrcAAeSw2Rtpx8uJ/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/zYwAAeSw5ohpx8uJ/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/fUgAAeSwgERpx8uJ/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/qeIAAeSwkcppx8uJ/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/JEgAAeSwXBNpx8uK/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/z1YAAeSwbzppx8uK/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/1WYAAeSwcalpx8uK/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/yGgAAeSwYFxpx8uK/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/BxoAAeSwxbxpx8uK/s-l1600.jpg"
+   ],
+   "url": "https://www.ebay.fr/itm/257493062166?hash=item3bf3c85216:g:QrcAAeSw2Rtpx8uJ",
+   "location": "FR",
+   "listed": "2026-05-17T17:00:01.000Z",
+   "firstSeen": "2026-05-17",
+   "aspects": [
+    [
+     "Type",
+     "Huile"
+    ]
+   ],
+   "description": "Tableau huile sur toile « Nuit Étoilée », Tucé, École De Cassis, 1973. Très belle peinture. 50*61cm Poids 3,3 kilos",
+   "title_en": "Oil painting “Starry Night,” Tucé, École de Cassis",
+   "description_en": "Oil on canvas painting titled “Starry Night,” by Tucé, École De Cassis, 1973. A very beautiful painting. 50 x 61 cm. Weight: 3.3 kilograms",
+   "tr_src": "a600dbdc6a18",
+   "cat": "Tableaux et dessins",
+   "sub": "Peintures",
+   "page": "objet/tableau-huile-nuit-etoilee-tuce-ecole-de-cassis-257493062166.html"
   },
   {
    "id": "257493061891",
@@ -11079,39 +11079,6 @@
    "cat": "Cabinet de curiosités",
    "sub": "Pipes et fumeurs",
    "page": "objet/pipe-ancienne-en-racine-de-bambou-257014999904.html"
-  },
-  {
-   "id": "257013307028",
-   "title": "Collier Biche De Bere",
-   "price": 60.0,
-   "currency": "EUR",
-   "condition": "Occasion",
-   "category": "Bijoux, montres",
-   "subcategory": "Colliers, pendentifs",
-   "images": [
-    "https://i.ebayimg.com/images/g/zk8AAeSwfxxoYTel/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/1-8AAeSwu3toYTel/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/SVEAAeSwKO1oYTel/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/~BQAAeSwJZFoYTel/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/-PYAAeSwfzRoYTem/s-l1600.jpg"
-   ],
-   "url": "https://www.ebay.fr/itm/257013307028?hash=item3bd72fd694:g:zk8AAeSwfxxoYTel",
-   "location": "FR",
-   "listed": "2025-07-12T08:39:34.000Z",
-   "firstSeen": "2025-07-12",
-   "aspects": [
-    [
-     "Marque",
-     "Biche de Bere"
-    ]
-   ],
-   "description": "Très élégant collier Biche De Bere en très bon état Poids 65 grammes Longueur 45-46cm",
-   "title_en": "Biche De Bere Necklace",
-   "description_en": "Very elegant Biche De Bere necklace in excellent condition. Weight: 65 grams. Length: 45–46 cm",
-   "tr_src": "ff53a9966ad7",
-   "cat": "Bijoux",
-   "sub": "Bijoux vintage",
-   "page": "objet/collier-biche-de-bere-257013307028.html"
   },
   {
    "id": "257013279434",

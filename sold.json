@@ -978,5 +978,19 @@
   "firstSeen": "2021-08-12",
   "goneOn": "2026-12-09",
   "days": 1945
+ },
+ {
+  "id": "257013307028",
+  "title": "Collier Biche De Bere",
+  "price": 60.0,
+  "currency": "EUR",
+  "category": "Bijoux, montres",
+  "subcategory": "Colliers, pendentifs",
+  "cat": "Bijoux",
+  "sub": "Bijoux vintage",
+  "image": "https://i.ebayimg.com/images/g/zk8AAeSwfxxoYTel/s-l1600.jpg",
+  "firstSeen": "2025-07-12",
+  "goneOn": "2026-12-12",
+  "days": 518
  }
 ]
