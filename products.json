@@ -2,7 +2,7 @@
  "shop": "Les Dinedourelles",
  "seller": "lesdinedourelles",
  "storeUrl": "https://www.ebay.fr/str/lesdinedourelles",
- "updated": "2026-12-13T04:34:50+00:00",
+ "updated": "2026-12-13T21:49:11+00:00",
  "cat_en": {
   "1ère guerre mondiale 14-18": "World War I, 1914–1918",
   "Absinthe, cuillère": "Absinthe, spoon",
@@ -813,6 +813,33 @@
    "page": "objet/boite-asiatique-en-bois-debut-20-eme-257537930566.html"
   },
   {
+   "id": "257537929863",
+   "title": "Oeuf d’autruche en céramique",
+   "price": 59.0,
+   "currency": "EUR",
+   "condition": "",
+   "category": "Art",
+   "subcategory": "Objets de décoration",
+   "images": [
+    "https://i.ebayimg.com/images/g/ktMAAeSwyJ5qDeMW/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/jFEAAeSwTpVqDeMW/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/vpoAAeSwTFBqDeMX/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/N-kAAeSwIGhqDeMX/s-l1600.jpg"
+   ],
+   "url": "https://www.ebay.fr/itm/257537929863?hash=item3bf674f287:g:ktMAAeSwyJ5qDeMW",
+   "location": "FR",
+   "listed": "2026-05-31T12:00:49.000Z",
+   "firstSeen": "2026-05-31",
+   "aspects": [],
+   "description": "Oeuf d’autruche en céramique. 1 kilo 18*11cm",
+   "title_en": "Ceramic ostrich egg",
+   "description_en": "Ceramic ostrich egg. 1 kilo, 18 x 11 cm",
+   "tr_src": "194accd56f14",
+   "cat": "Cabinet de curiosités",
+   "sub": "Médecine, sciences et naturalia",
+   "page": "objet/oeuf-d-autruche-en-ceramique-257537929863.html"
+  },
+  {
    "id": "257537929017",
    "title": "Paire de bougeoirs vintage Argenté et cuir",
    "price": 89.0,
@@ -1049,6 +1076,38 @@
    "cat": "Cabinet de curiosités",
    "sub": "Écriture et bureau",
    "page": "objet/presse-papier-en-marbre-rouge-pyramidale-vintage-257537926483.html"
+  },
+  {
+   "id": "257537912773",
+   "title": "Petit vide poche en Porcelaine chinoise 19 Eme",
+   "price": 69.0,
+   "currency": "EUR",
+   "condition": "",
+   "category": "Art",
+   "subcategory": "Objets du XXe, récents",
+   "images": [
+    "https://i.ebayimg.com/images/g/3z8AAeSwgntqDepD/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/g8QAAeSw8GhqDepD/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/tVwAAeSwYRNqDepD/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/EWAAAeSwn8tqDepD/s-l1600.jpg"
+   ],
+   "url": "https://www.ebay.fr/itm/257537912773?hash=item3bf674afc5:g:3z8AAeSwgntqDepD",
+   "location": "FR",
+   "listed": "2026-05-31T11:46:54.000Z",
+   "firstSeen": "2026-05-31",
+   "aspects": [
+    [
+     "Matière",
+     "Porcelaine"
+    ]
+   ],
+   "description": "Petit vide poche en céramique chinoise. 13*7cm 90g",
+   "title_en": "Small Chinese porcelain trinket dish from the 19th century",
+   "description_en": "Small Chinese ceramic trinket dish. 13 x 7 cm, 90 g",
+   "tr_src": "d94fdfc7e5fe",
+   "cat": "Asie et Orient",
+   "sub": "Chine",
+   "page": "objet/petit-vide-poche-en-porcelaine-chinoise-19-eme-257537912773.html"
   },
   {
    "id": "257537911145",
@@ -5208,6 +5267,39 @@
    "page": "objet/paire-de-vases-en-verre-rose-et-doree-257305148864.html"
   },
   {
+   "id": "257305147982",
+   "title": "Moule en céramique ancien",
+   "price": 65.0,
+   "currency": "EUR",
+   "condition": "",
+   "category": "Art",
+   "subcategory": "Objets du XXe, récents",
+   "images": [
+    "https://i.ebayimg.com/images/g/02wAAeSwPvRpFecY/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/9~EAAeSwFVFpFecZ/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/6XwAAeSwTllpFecY/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/aYcAAeSw1V5pFecX/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/iPMAAeSw71lpFecZ/s-l1600.jpg"
+   ],
+   "url": "https://www.ebay.fr/itm/257305147982?hash=item3be894fa4e:g:02wAAeSwPvRpFecY",
+   "location": "FR",
+   "listed": "2026-01-27T17:30:01.000Z",
+   "firstSeen": "2026-01-27",
+   "aspects": [
+    [
+     "Matière",
+     "Céramique"
+    ]
+   ],
+   "description": "Moule en céramique ancien en parfait état. Représentation d’un arbre et deux oiseaux. Poids 1 kilo Dimension27*20*6cm",
+   "title_en": "Antique ceramic mold",
+   "description_en": "Antique ceramic mold in perfect condition. Depicts a tree and two birds. Weight: 1 kilo. Dimensions: 27 × 20 × 6 cm",
+   "tr_src": "6b70bf5f732b",
+   "cat": "Arts de la table",
+   "sub": "Ustensiles et vaisselle anciens",
+   "page": "objet/moule-en-ceramique-ancien-257305147982.html"
+  },
+  {
    "id": "257305147468",
    "title": "Diorama Hong Kong 1951",
    "price": 89.0,
@@ -5367,6 +5459,44 @@
    "cat": "Arts de la table",
    "sub": "Ustensiles et vaisselle anciens",
    "page": "objet/ancien-moule-a-brioche-en-ceramique-257305145291.html"
+  },
+  {
+   "id": "257305144603",
+   "title": "Trio d’œufs en verre décoratifs",
+   "price": 79.0,
+   "currency": "EUR",
+   "condition": "",
+   "category": "Art",
+   "subcategory": "Objets du XXe, récents",
+   "images": [
+    "https://i.ebayimg.com/images/g/0kYAAeSwdwtpFe5P/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/zFEAAeSwRrFpFe5P/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/g8sAAeSwZilpFe5P/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/3nUAAeSw5wRpFe5P/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/VWAAAeSw9whpFe5Q/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/h~QAAeSwfI1pFe7g/s-l1600.jpg"
+   ],
+   "url": "https://www.ebay.fr/itm/257305144603?hash=item3be894ed1b:g:0kYAAeSwdwtpFe5P",
+   "location": "FR",
+   "listed": "2026-01-24T19:15:01.000Z",
+   "firstSeen": "2026-01-24",
+   "aspects": [
+    [
+     "Matière",
+     "Verre"
+    ],
+    [
+     "Sous-type",
+     "Œuf décoratif"
+    ]
+   ],
+   "description": "Trio d’œufs en verre décoratifs. En excellent état. Signés. Poids 1,1 kilos les 3 Dimensions 10*6cm - 18*10cm - 26*10",
+   "title_en": "Set of three decorative glass eggs",
+   "description_en": "Set of three decorative glass eggs. In excellent condition. Signed. Weight: 1.1 kilograms for all three. Dimensions: 10 × 6 cm, 18 × 10 cm, 26 × 10 cm",
+   "tr_src": "768a28527b63",
+   "cat": "Verre et cristal",
+   "sub": "Carafes, flacons et verres",
+   "page": "objet/trio-d-ufs-en-verre-decoratifs-257305144603.html"
   },
   {
    "id": "257305143921",
@@ -6167,6 +6297,39 @@
    "cat": "Asie et Orient",
    "sub": "Inde, Tibet et Népal",
    "page": "objet/petite-statuette-de-divinite-indou-en-bois-19eme-257305128210.html"
+  },
+  {
+   "id": "257305126162",
+   "title": "Statuette en bois 20eme homme indonésien",
+   "price": 79.0,
+   "currency": "EUR",
+   "condition": "",
+   "category": "Art",
+   "subcategory": "Arts, objets ethniques",
+   "images": [
+    "https://i.ebayimg.com/images/g/-aUAAeSwh5ZpOZX3/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/fY8AAeSwBjtpOZX3/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/kTkAAeSwHb5pOZX4/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/6UwAAeSwsDRpOZX4/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/BaIAAeSw30VpOZX4/s-l1600.jpg"
+   ],
+   "url": "https://www.ebay.fr/itm/257305126162?hash=item3be894a512:g:-aUAAeSwh5ZpOZX3",
+   "location": "FR",
+   "listed": "2026-01-14T18:00:01.000Z",
+   "firstSeen": "2026-01-14",
+   "aspects": [
+    [
+     "Matière",
+     "Bois"
+    ]
+   ],
+   "description": "Statuette en bois 20eme homme indonésien. Un bras est abîmé. Belle patine. Poids 220g Dimensions 28*9*7cm",
+   "title_en": "20th-century Indonesian wooden figurine of a man",
+   "description_en": "20th-century Indonesian wooden figurine of a man. One arm is damaged. Beautiful patina. Weight: 220 g. Dimensions: 28 × 9 × 7 cm",
+   "tr_src": "fd1de44518b1",
+   "cat": "Asie et Orient",
+   "sub": "Asie du Sud-Est et Océanie",
+   "page": "objet/statuette-en-bois-20eme-homme-indonesien-257305126162.html"
   },
   {
    "id": "257305125364",
@@ -7053,6 +7216,42 @@
    "page": "objet/paire-de-pique-cierges-en-laiton-dore-257245092094.html"
   },
   {
+   "id": "257245091558",
+   "title": "Grande jarre en laiton 19eme",
+   "price": 209.0,
+   "currency": "EUR",
+   "condition": "",
+   "category": "Art",
+   "subcategory": "Objets du XIXe et avant",
+   "images": [
+    "https://i.ebayimg.com/images/g/MjYAAeSw0qlpBi87/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/EsoAAeSwt85pBi87/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/HLMAAeSwakppBi87/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/JpMAAeSwJxFpBi87/s-l1600.jpg"
+   ],
+   "url": "https://www.ebay.fr/itm/257245091558?hash=item3be50096e6:g:MjYAAeSw0qlpBi87",
+   "location": "FR",
+   "listed": "2025-12-11T16:30:01.000Z",
+   "firstSeen": "2025-12-11",
+   "aspects": [
+    [
+     "Matière",
+     "Laiton"
+    ],
+    [
+     "Sous-type",
+     "Vase"
+    ]
+   ],
+   "description": "Grande jare en laiton 19eme en bel état général. Poids 4,1 kilos Dimensions 42*35*35cm",
+   "title_en": "Large 19th-century brass jar",
+   "description_en": "Large 19th-century brass jar in good overall condition. Weight: 4.1 kilograms. Dimensions: 42 × 35 × 35 cm",
+   "tr_src": "beee91a47ad6",
+   "cat": "Mobilier et décoration",
+   "sub": "Objets de décoration",
+   "page": "objet/grande-jarre-en-laiton-19eme-257245091558.html"
+  },
+  {
    "id": "257245091389",
    "title": "Grand pot en bois népalais",
    "price": 349.0,
@@ -7799,45 +7998,6 @@
    "page": "objet/vase-decoratif-verre-et-bronze-257146568432.html"
   },
   {
-   "id": "257146569623",
-   "title": "Miroir en plâtre polychrome, Art Nouveau signé Joliveaux",
-   "price": 490.0,
-   "currency": "EUR",
-   "condition": "",
-   "category": "Art",
-   "subcategory": "Sculptures, statues",
-   "images": [
-    "https://i.ebayimg.com/images/g/KQEAAeSwEnNom1wS/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/rKEAAeSwmQRom1wS/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/IPoAAeSwPu5om1wR/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/8aAAAeSwEUVom1wS/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/usEAAeSwaNlom1wS/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/aO8AAeSwDGBom1wS/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/7J4AAeSwZYRom1wS/s-l1600.jpg"
-   ],
-   "url": "https://www.ebay.fr/itm/257146569623?hash=item3bdf214397:g:KQEAAeSwEnNom1wS",
-   "location": "FR",
-   "listed": "2025-10-11T16:00:01.000Z",
-   "firstSeen": "2025-10-11",
-   "aspects": [
-    [
-     "Matière",
-     "Plâtre"
-    ],
-    [
-     "Caractéristiques",
-     "Signée"
-    ]
-   ],
-   "description": "Miroir en plâtre polychrome, Art Nouveau signé Joliveaux. En bel état général. Dimensions 52*38*17cm Poids : 9 kilos",
-   "title_en": "Polychrome plaster mirror, Art Nouveau, signed Joliveaux",
-   "description_en": "Polychrome plaster mirror, Art Nouveau, signed Joliveaux. In good overall condition. Dimensions: 52 x 38 x 17 cm. Weight: 9 kilograms",
-   "tr_src": "bca1563ca2f1",
-   "cat": "Mobilier et décoration",
-   "sub": "Miroirs",
-   "page": "objet/miroir-en-platre-polychrome-art-nouveau-signe-joliveaux-257146569623.html"
-  },
-  {
    "id": "257146568064",
    "title": "Sculpture bronze Malienne",
    "price": 175.0,
@@ -7877,6 +8037,45 @@
    "cat": "Arts d'Afrique",
    "sub": "Statues et fétiches",
    "page": "objet/sculpture-bronze-malienne-257146568064.html"
+  },
+  {
+   "id": "257146569623",
+   "title": "Miroir en plâtre polychrome, Art Nouveau signé Joliveaux",
+   "price": 490.0,
+   "currency": "EUR",
+   "condition": "",
+   "category": "Art",
+   "subcategory": "Sculptures, statues",
+   "images": [
+    "https://i.ebayimg.com/images/g/KQEAAeSwEnNom1wS/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/rKEAAeSwmQRom1wS/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/IPoAAeSwPu5om1wR/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/8aAAAeSwEUVom1wS/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/usEAAeSwaNlom1wS/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/aO8AAeSwDGBom1wS/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/7J4AAeSwZYRom1wS/s-l1600.jpg"
+   ],
+   "url": "https://www.ebay.fr/itm/257146569623?hash=item3bdf214397:g:KQEAAeSwEnNom1wS",
+   "location": "FR",
+   "listed": "2025-10-11T16:00:01.000Z",
+   "firstSeen": "2025-10-11",
+   "aspects": [
+    [
+     "Matière",
+     "Plâtre"
+    ],
+    [
+     "Caractéristiques",
+     "Signée"
+    ]
+   ],
+   "description": "Miroir en plâtre polychrome, Art Nouveau signé Joliveaux. En bel état général. Dimensions 52*38*17cm Poids : 9 kilos",
+   "title_en": "Polychrome plaster mirror, Art Nouveau, signed Joliveaux",
+   "description_en": "Polychrome plaster mirror, Art Nouveau, signed Joliveaux. In good overall condition. Dimensions: 52 x 38 x 17 cm. Weight: 9 kilograms",
+   "tr_src": "bca1563ca2f1",
+   "cat": "Mobilier et décoration",
+   "sub": "Miroirs",
+   "page": "objet/miroir-en-platre-polychrome-art-nouveau-signe-joliveaux-257146569623.html"
   },
   {
    "id": "257146567191",
@@ -7985,6 +8184,41 @@
    "cat": "Tableaux et dessins",
    "sub": "Peintures",
    "page": "objet/tableau-mere-et-enfant-257146563814.html"
+  },
+  {
+   "id": "257146562063",
+   "title": "Statuette Immortel en Bambou 19ème",
+   "price": 220.0,
+   "currency": "EUR",
+   "condition": "",
+   "category": "Art",
+   "subcategory": "Objets du XIXe et avant",
+   "images": [
+    "https://i.ebayimg.com/images/g/SDYAAeSwrF9ole-s/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/JNkAAeSwtNZole-4/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/B2cAAeSwGIxole-q/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/RkMAAeSwHRpole-1/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/nn8AAeSwbixole-s/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/AIMAAeSwfx5ole-4/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/OnQAAeSwpvFole-0/s-l1600.jpg"
+   ],
+   "url": "https://www.ebay.fr/itm/257146562063?hash=item3bdf21260f:g:SDYAAeSwrF9ole-s",
+   "location": "FR",
+   "listed": "2025-10-08T16:45:01.000Z",
+   "firstSeen": "2025-10-08",
+   "aspects": [
+    [
+     "Matière",
+     "Bois"
+    ]
+   ],
+   "description": "Statuette en bambou datant du 19ème et représentant un Immortel, en état d’usage Poids 290 grammes Dimensions : 23*13*11cm",
+   "title_en": "19th-Century Bamboo \"Immortal\" Statuette",
+   "description_en": "19th-century bamboo statuette depicting an Immortal, in used condition. Weight: 290 grams. Dimensions: 23 × 13 × 11 cm",
+   "tr_src": "c1d44e27a965",
+   "cat": "Asie et Orient",
+   "sub": "Chine",
+   "page": "objet/statuette-immortel-en-bambou-19eme-257146562063.html"
   },
   {
    "id": "257146573919",
@@ -8555,6 +8789,39 @@
    "page": "objet/paire-de-vases-bleu-en-verre-257112271927.html"
   },
   {
+   "id": "257112271437",
+   "title": "Ancienne lampe à huile Indienne",
+   "price": 89.0,
+   "currency": "EUR",
+   "condition": "",
+   "category": "Art",
+   "subcategory": "Objets du XIXe et avant",
+   "images": [
+    "https://i.ebayimg.com/images/g/xe0AAeSwb7Jopfzq/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/02AAAeSwm75opfzq/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/V48AAeSwhbVopfzq/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/tgIAAeSwvg9opfzt/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/VQkAAeSw43popfzq/s-l1600.jpg"
+   ],
+   "url": "https://www.ebay.fr/itm/257112271437?hash=item3bdd15ea4d:g:xe0AAeSwb7Jopfzq",
+   "location": "FR",
+   "listed": "2025-09-19T16:45:01.000Z",
+   "firstSeen": "2025-09-19",
+   "aspects": [
+    [
+     "Origine",
+     "Moyen-Orient"
+    ]
+   ],
+   "description": "Ancienne lampe à huile indienne avec 5 sorties et à décor de félin, très belle patine. Poids 750 grammes Dimensions 14*16*16cm",
+   "title_en": "Antique Indian oil lamp",
+   "description_en": "Antique Indian oil lamp with 5 spouts and a feline design, featuring a beautiful patina. Weight: 750 grams. Dimensions: 14 x 16 x 16 cm",
+   "tr_src": "0a5d8e0a5a93",
+   "cat": "Luminaires et bougeoirs",
+   "sub": "Lampes",
+   "page": "objet/ancienne-lampe-a-huile-indienne-257112271437.html"
+  },
+  {
    "id": "257112271035",
    "title": "Bronze Dogon, Mali 20eme",
    "price": 195.0,
@@ -8590,39 +8857,6 @@
    "cat": "Arts d'Afrique",
    "sub": "Statues et fétiches",
    "page": "objet/bronze-dogon-mali-20eme-257112271035.html"
-  },
-  {
-   "id": "257112271437",
-   "title": "Ancienne lampe à huile Indienne",
-   "price": 89.0,
-   "currency": "EUR",
-   "condition": "",
-   "category": "Art",
-   "subcategory": "Objets du XIXe et avant",
-   "images": [
-    "https://i.ebayimg.com/images/g/xe0AAeSwb7Jopfzq/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/02AAAeSwm75opfzq/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/V48AAeSwhbVopfzq/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/tgIAAeSwvg9opfzt/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/VQkAAeSw43popfzq/s-l1600.jpg"
-   ],
-   "url": "https://www.ebay.fr/itm/257112271437?hash=item3bdd15ea4d:g:xe0AAeSwb7Jopfzq",
-   "location": "FR",
-   "listed": "2025-09-19T16:45:01.000Z",
-   "firstSeen": "2025-09-19",
-   "aspects": [
-    [
-     "Origine",
-     "Moyen-Orient"
-    ]
-   ],
-   "description": "Ancienne lampe à huile indienne avec 5 sorties et à décor de félin, très belle patine. Poids 750 grammes Dimensions 14*16*16cm",
-   "title_en": "Antique Indian oil lamp",
-   "description_en": "Antique Indian oil lamp with 5 spouts and a feline design, featuring a beautiful patina. Weight: 750 grams. Dimensions: 14 x 16 x 16 cm",
-   "tr_src": "0a5d8e0a5a93",
-   "cat": "Luminaires et bougeoirs",
-   "sub": "Lampes",
-   "page": "objet/ancienne-lampe-a-huile-indienne-257112271437.html"
   },
   {
    "id": "257112268588",
@@ -11194,6 +11428,34 @@
    "cat": "Asie et Orient",
    "sub": "Inde, Tibet et Népal",
    "page": "objet/ancienne-tirelire-a-decor-indien-256731567155.html"
+  },
+  {
+   "id": "256731516545",
+   "title": "Paire De Chaussures En Cuir Perse 19EME",
+   "price": 120.0,
+   "currency": "EUR",
+   "condition": "",
+   "category": "Art",
+   "subcategory": "Objets du XIXe et avant",
+   "images": [
+    "https://i.ebayimg.com/images/g/22MAAOSwvwpnSIbK/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/7gYAAOSw9DRnSIbL/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/Xb4AAOSwOeRnSIbM/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/q~IAAOSwjFVnSIbM/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/6k8AAOSwWQRnSIbN/s-l1600.jpg"
+   ],
+   "url": "https://www.ebay.fr/itm/256731516545?hash=item3bc6640e81:g:22MAAOSwvwpnSIbK",
+   "location": "FR",
+   "listed": "2024-11-28T15:07:13.000Z",
+   "firstSeen": "2024-11-28",
+   "aspects": [],
+   "description": "Paire De Chaussures En Cuir Perse 19EME.",
+   "title_en": "Pair of 19th-Century Persian Leather Shoes",
+   "description_en": "Pair of 19th-Century Persian Leather Shoes.",
+   "tr_src": "71b53cebc031",
+   "cat": "Asie et Orient",
+   "sub": "Maghreb et Orient",
+   "page": "objet/paire-de-chaussures-en-cuir-perse-19eme-256731516545.html"
   },
   {
    "id": "256731489547",
