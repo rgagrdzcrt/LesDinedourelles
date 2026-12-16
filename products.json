@@ -2,7 +2,7 @@
  "shop": "Les Dinedourelles",
  "seller": "lesdinedourelles",
  "storeUrl": "https://www.ebay.fr/str/lesdinedourelles",
- "updated": "2026-12-16T08:39:29+00:00",
+ "updated": "2026-12-16T21:09:40+00:00",
  "cat_en": {
   "1ère guerre mondiale 14-18": "World War I, 1914–1918",
   "Absinthe, cuillère": "Absinthe, spoon",
@@ -7214,6 +7214,42 @@
    "cat": "Cabinet de curiosités",
    "sub": "Art religieux",
    "page": "objet/paire-de-pique-cierges-en-laiton-dore-257245092094.html"
+  },
+  {
+   "id": "257245091558",
+   "title": "Grande jarre en laiton 19eme",
+   "price": 209.0,
+   "currency": "EUR",
+   "condition": "",
+   "category": "Art",
+   "subcategory": "Objets du XIXe et avant",
+   "images": [
+    "https://i.ebayimg.com/images/g/MjYAAeSw0qlpBi87/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/EsoAAeSwt85pBi87/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/HLMAAeSwakppBi87/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/JpMAAeSwJxFpBi87/s-l1600.jpg"
+   ],
+   "url": "https://www.ebay.fr/itm/257245091558?hash=item3be50096e6:g:MjYAAeSw0qlpBi87",
+   "location": "FR",
+   "listed": "2025-12-11T16:30:01.000Z",
+   "firstSeen": "2025-12-11",
+   "aspects": [
+    [
+     "Matière",
+     "Laiton"
+    ],
+    [
+     "Sous-type",
+     "Vase"
+    ]
+   ],
+   "description": "Grande jare en laiton 19eme en bel état général. Poids 4,1 kilos Dimensions 42*35*35cm",
+   "title_en": "Large 19th-century brass jar",
+   "description_en": "Large 19th-century brass jar in good overall condition. Weight: 4.1 kilograms. Dimensions: 42 × 35 × 35 cm",
+   "tr_src": "beee91a47ad6",
+   "cat": "Mobilier et décoration",
+   "sub": "Objets de décoration",
+   "page": "objet/grande-jarre-en-laiton-19eme-257245091558.html"
   },
   {
    "id": "257245091389",
