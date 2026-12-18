@@ -2,7 +2,7 @@
  "shop": "Les Dinedourelles",
  "seller": "lesdinedourelles",
  "storeUrl": "https://www.ebay.fr/str/lesdinedourelles",
- "updated": "2026-12-18T05:30:43+00:00",
+ "updated": "2026-12-18T12:55:21+00:00",
  "cat_en": {
   "1ère guerre mondiale 14-18": "World War I, 1914–1918",
   "Absinthe, cuillère": "Absinthe, spoon",
@@ -7216,6 +7216,42 @@
    "page": "objet/paire-de-pique-cierges-en-laiton-dore-257245092094.html"
   },
   {
+   "id": "257245091558",
+   "title": "Grande jarre en laiton 19eme",
+   "price": 209.0,
+   "currency": "EUR",
+   "condition": "",
+   "category": "Art",
+   "subcategory": "Objets du XIXe et avant",
+   "images": [
+    "https://i.ebayimg.com/images/g/MjYAAeSw0qlpBi87/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/EsoAAeSwt85pBi87/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/HLMAAeSwakppBi87/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/JpMAAeSwJxFpBi87/s-l1600.jpg"
+   ],
+   "url": "https://www.ebay.fr/itm/257245091558?hash=item3be50096e6:g:MjYAAeSw0qlpBi87",
+   "location": "FR",
+   "listed": "2025-12-11T16:30:01.000Z",
+   "firstSeen": "2025-12-11",
+   "aspects": [
+    [
+     "Matière",
+     "Laiton"
+    ],
+    [
+     "Sous-type",
+     "Vase"
+    ]
+   ],
+   "description": "Grande jare en laiton 19eme en bel état général. Poids 4,1 kilos Dimensions 42*35*35cm",
+   "title_en": "Large 19th-century brass jar",
+   "description_en": "Large 19th-century brass jar in good overall condition. Weight: 4.1 kilograms. Dimensions: 42 × 35 × 35 cm",
+   "tr_src": "beee91a47ad6",
+   "cat": "Mobilier et décoration",
+   "sub": "Objets de décoration",
+   "page": "objet/grande-jarre-en-laiton-19eme-257245091558.html"
+  },
+  {
    "id": "257245091389",
    "title": "Grand pot en bois népalais",
    "price": 349.0,
@@ -7889,41 +7925,6 @@
    "page": "objet/vase-chinois-debut-20eme-257146568791.html"
   },
   {
-   "id": "257146569156",
-   "title": "Miroir à Parcloses en laiton",
-   "price": 270.0,
-   "currency": "EUR",
-   "condition": "",
-   "category": "Art",
-   "subcategory": "Miroirs",
-   "images": [
-    "https://i.ebayimg.com/images/g/EeMAAeSwuQxom1YI/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/IvYAAeSw~lZom1YI/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/54AAAeSwV15om1YI/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/hgIAAeSwv9Bom1YI/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/kCsAAeSwcH5om1YI/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/PCkAAeSwIwxom1YI/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/EyYAAeSwKKRom1YI/s-l1600.jpg"
-   ],
-   "url": "https://www.ebay.fr/itm/257146569156?hash=item3bdf2141c4:g:EeMAAeSwuQxom1YI",
-   "location": "FR",
-   "listed": "2025-10-11T17:00:01.000Z",
-   "firstSeen": "2025-10-11",
-   "aspects": [
-    [
-     "Matière du cadre",
-     "Laiton"
-    ]
-   ],
-   "description": "Miroir à Parcloses en laiton anciennement doré à décor de feuillages. Dimensions : 59*34cm Poids : 2,6 kilos",
-   "title_en": "Mirror with Brass Glazing Beads",
-   "description_en": "Mirror with brass frames, formerly gilded, featuring a foliage design. Dimensions: 59 x 34 cm. Weight: 2.6 kilograms",
-   "tr_src": "a7bb0b28f33c",
-   "cat": "Mobilier et décoration",
-   "sub": "Miroirs",
-   "page": "objet/miroir-a-parcloses-en-laiton-257146569156.html"
-  },
-  {
    "id": "257146568432",
    "title": "Vase décoratif verre et bronze",
    "price": 199.0,
@@ -7960,6 +7961,41 @@
    "cat": "Verre et cristal",
    "sub": "Carafes, flacons et verres",
    "page": "objet/vase-decoratif-verre-et-bronze-257146568432.html"
+  },
+  {
+   "id": "257146569156",
+   "title": "Miroir à Parcloses en laiton",
+   "price": 270.0,
+   "currency": "EUR",
+   "condition": "",
+   "category": "Art",
+   "subcategory": "Miroirs",
+   "images": [
+    "https://i.ebayimg.com/images/g/EeMAAeSwuQxom1YI/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/IvYAAeSw~lZom1YI/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/54AAAeSwV15om1YI/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/hgIAAeSwv9Bom1YI/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/kCsAAeSwcH5om1YI/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/PCkAAeSwIwxom1YI/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/EyYAAeSwKKRom1YI/s-l1600.jpg"
+   ],
+   "url": "https://www.ebay.fr/itm/257146569156?hash=item3bdf2141c4:g:EeMAAeSwuQxom1YI",
+   "location": "FR",
+   "listed": "2025-10-11T17:00:01.000Z",
+   "firstSeen": "2025-10-11",
+   "aspects": [
+    [
+     "Matière du cadre",
+     "Laiton"
+    ]
+   ],
+   "description": "Miroir à Parcloses en laiton anciennement doré à décor de feuillages. Dimensions : 59*34cm Poids : 2,6 kilos",
+   "title_en": "Mirror with Brass Glazing Beads",
+   "description_en": "Mirror with brass frames, formerly gilded, featuring a foliage design. Dimensions: 59 x 34 cm. Weight: 2.6 kilograms",
+   "tr_src": "a7bb0b28f33c",
+   "cat": "Mobilier et décoration",
+   "sub": "Miroirs",
+   "page": "objet/miroir-a-parcloses-en-laiton-257146569156.html"
   },
   {
    "id": "257146568064",
@@ -11392,6 +11428,34 @@
    "cat": "Asie et Orient",
    "sub": "Inde, Tibet et Népal",
    "page": "objet/ancienne-tirelire-a-decor-indien-256731567155.html"
+  },
+  {
+   "id": "256731516545",
+   "title": "Paire De Chaussures En Cuir Perse 19EME",
+   "price": 120.0,
+   "currency": "EUR",
+   "condition": "",
+   "category": "Art",
+   "subcategory": "Objets du XIXe et avant",
+   "images": [
+    "https://i.ebayimg.com/images/g/22MAAOSwvwpnSIbK/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/7gYAAOSw9DRnSIbL/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/Xb4AAOSwOeRnSIbM/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/q~IAAOSwjFVnSIbM/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/6k8AAOSwWQRnSIbN/s-l1600.jpg"
+   ],
+   "url": "https://www.ebay.fr/itm/256731516545?hash=item3bc6640e81:g:22MAAOSwvwpnSIbK",
+   "location": "FR",
+   "listed": "2024-11-28T15:07:13.000Z",
+   "firstSeen": "2024-11-28",
+   "aspects": [],
+   "description": "Paire De Chaussures En Cuir Perse 19EME.",
+   "title_en": "Pair of 19th-Century Persian Leather Shoes",
+   "description_en": "Pair of 19th-Century Persian Leather Shoes.",
+   "tr_src": "71b53cebc031",
+   "cat": "Asie et Orient",
+   "sub": "Maghreb et Orient",
+   "page": "objet/paire-de-chaussures-en-cuir-perse-19eme-256731516545.html"
   },
   {
    "id": "256731489547",
