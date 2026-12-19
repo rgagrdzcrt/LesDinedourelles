@@ -1104,5 +1104,19 @@
   "firstSeen": "2024-11-28",
   "goneOn": "2026-12-13",
   "days": 745
+ },
+ {
+  "id": "257054729629",
+  "title": "Bambou sculpté Japonais 19eme",
+  "price": 280.0,
+  "currency": "EUR",
+  "category": "Art",
+  "subcategory": "Objets du XIXe et avant",
+  "cat": "Asie et Orient",
+  "sub": "Japon",
+  "image": "https://i.ebayimg.com/images/g/jx8AAeSwKjloWqXP/s-l1600.jpg",
+  "firstSeen": "2025-08-08",
+  "goneOn": "2026-12-19",
+  "days": 498
  }
 ]
