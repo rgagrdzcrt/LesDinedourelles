@@ -2,7 +2,7 @@
  "shop": "Les Dinedourelles",
  "seller": "lesdinedourelles",
  "storeUrl": "https://www.ebay.fr/str/lesdinedourelles",
- "updated": "2026-12-19T12:22:35+00:00",
+ "updated": "2026-12-19T17:12:25+00:00",
  "cat_en": {
   "1ère guerre mondiale 14-18": "World War I, 1914–1918",
   "Absinthe, cuillère": "Absinthe, spoon",
@@ -11401,6 +11401,34 @@
    "cat": "Asie et Orient",
    "sub": "Inde, Tibet et Népal",
    "page": "objet/ancienne-tirelire-a-decor-indien-256731567155.html"
+  },
+  {
+   "id": "256731516545",
+   "title": "Paire De Chaussures En Cuir Perse 19EME",
+   "price": 120.0,
+   "currency": "EUR",
+   "condition": "",
+   "category": "Art",
+   "subcategory": "Objets du XIXe et avant",
+   "images": [
+    "https://i.ebayimg.com/images/g/22MAAOSwvwpnSIbK/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/7gYAAOSw9DRnSIbL/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/Xb4AAOSwOeRnSIbM/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/q~IAAOSwjFVnSIbM/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/6k8AAOSwWQRnSIbN/s-l1600.jpg"
+   ],
+   "url": "https://www.ebay.fr/itm/256731516545?hash=item3bc6640e81:g:22MAAOSwvwpnSIbK",
+   "location": "FR",
+   "listed": "2024-11-28T15:07:13.000Z",
+   "firstSeen": "2024-11-28",
+   "aspects": [],
+   "description": "Paire De Chaussures En Cuir Perse 19EME.",
+   "title_en": "Pair of 19th-Century Persian Leather Shoes",
+   "description_en": "Pair of 19th-Century Persian Leather Shoes.",
+   "tr_src": "71b53cebc031",
+   "cat": "Asie et Orient",
+   "sub": "Maghreb et Orient",
+   "page": "objet/paire-de-chaussures-en-cuir-perse-19eme-256731516545.html"
   },
   {
    "id": "256731489547",
