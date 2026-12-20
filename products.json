@@ -2,7 +2,7 @@
  "shop": "Les Dinedourelles",
  "seller": "lesdinedourelles",
  "storeUrl": "https://www.ebay.fr/str/lesdinedourelles",
- "updated": "2026-12-19T21:25:42+00:00",
+ "updated": "2026-12-20T05:11:52+00:00",
  "cat_en": {
   "1ère guerre mondiale 14-18": "World War I, 1914–1918",
   "Absinthe, cuillère": "Absinthe, spoon",
@@ -5265,39 +5265,6 @@
    "cat": "Verre et cristal",
    "sub": "Carafes, flacons et verres",
    "page": "objet/paire-de-vases-en-verre-rose-et-doree-257305148864.html"
-  },
-  {
-   "id": "257305147982",
-   "title": "Moule en céramique ancien",
-   "price": 65.0,
-   "currency": "EUR",
-   "condition": "",
-   "category": "Art",
-   "subcategory": "Objets du XXe, récents",
-   "images": [
-    "https://i.ebayimg.com/images/g/02wAAeSwPvRpFecY/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/9~EAAeSwFVFpFecZ/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/6XwAAeSwTllpFecY/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/aYcAAeSw1V5pFecX/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/iPMAAeSw71lpFecZ/s-l1600.jpg"
-   ],
-   "url": "https://www.ebay.fr/itm/257305147982?hash=item3be894fa4e:g:02wAAeSwPvRpFecY",
-   "location": "FR",
-   "listed": "2026-01-27T17:30:01.000Z",
-   "firstSeen": "2026-01-27",
-   "aspects": [
-    [
-     "Matière",
-     "Céramique"
-    ]
-   ],
-   "description": "Moule en céramique ancien en parfait état. Représentation d’un arbre et deux oiseaux. Poids 1 kilo Dimension27*20*6cm",
-   "title_en": "Antique ceramic mold",
-   "description_en": "Antique ceramic mold in perfect condition. Depicts a tree and two birds. Weight: 1 kilo. Dimensions: 27 × 20 × 6 cm",
-   "tr_src": "6b70bf5f732b",
-   "cat": "Arts de la table",
-   "sub": "Ustensiles et vaisselle anciens",
-   "page": "objet/moule-en-ceramique-ancien-257305147982.html"
   },
   {
    "id": "257305147468",
