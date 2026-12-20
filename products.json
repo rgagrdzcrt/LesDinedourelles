@@ -2,7 +2,7 @@
  "shop": "Les Dinedourelles",
  "seller": "lesdinedourelles",
  "storeUrl": "https://www.ebay.fr/str/lesdinedourelles",
- "updated": "2026-12-20T12:29:00+00:00",
+ "updated": "2026-12-20T21:42:19+00:00",
  "cat_en": {
   "1ère guerre mondiale 14-18": "World War I, 1914–1918",
   "Absinthe, cuillère": "Absinthe, spoon",
@@ -4478,6 +4478,41 @@
    "cat": "Luminaires et bougeoirs",
    "sub": "Bougeoirs et candélabres",
    "page": "objet/bougeoir-en-verre-scandinave-annees-70-257330341231.html"
+  },
+  {
+   "id": "257330340239",
+   "title": "Paire de candélabres en Bronze doré",
+   "price": 490.0,
+   "currency": "EUR",
+   "condition": "",
+   "category": "Art",
+   "subcategory": "Objets du XIXe et avant",
+   "images": [
+    "https://i.ebayimg.com/images/g/AZ0AAeSwRDdpBdPt/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/d~oAAeSw0wJpBdPt/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/MFcAAeSwNaJpBdPt/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/D7cAAeSw3Q9pBdPt/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/emoAAeSwX3xpBdPu/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/BxcAAeSw9oRpBdPu/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/TB0AAeSwiwxpBdPu/s-l1600.jpg"
+   ],
+   "url": "https://www.ebay.fr/itm/257330340239?hash=item3bea15618f:g:AZ0AAeSwRDdpBdPt",
+   "location": "FR",
+   "listed": "2026-02-08T16:45:01.000Z",
+   "firstSeen": "2026-02-08",
+   "aspects": [
+    [
+     "Matière",
+     "Bronze"
+    ]
+   ],
+   "description": "Paire de candélabres 4 feux en Bronze doré fin 19eme en très bon état. Poids : 6 kilos la paire Dimensions : 47*23*23cm",
+   "title_en": "Pair of gilded bronze candelabra",
+   "description_en": "Pair of 4-light candelabras in gilded bronze from the late 19th century, in very good condition. Weight: 6 kilograms per pair. Dimensions: 47 × 23 × 23 cm",
+   "tr_src": "25adeb62fe53",
+   "cat": "Luminaires et bougeoirs",
+   "sub": "Bougeoirs et candélabres",
+   "page": "objet/paire-de-candelabres-en-bronze-dore-257330340239.html"
   },
   {
    "id": "257330338759",
