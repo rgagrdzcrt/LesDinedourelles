@@ -1118,5 +1118,19 @@
   "firstSeen": "2025-08-08",
   "goneOn": "2026-12-19",
   "days": 498
+ },
+ {
+  "id": "257330340239",
+  "title": "Paire de candélabres en Bronze doré",
+  "price": 490.0,
+  "currency": "EUR",
+  "category": "Art",
+  "subcategory": "Objets du XIXe et avant",
+  "cat": "Luminaires et bougeoirs",
+  "sub": "Bougeoirs et candélabres",
+  "image": "https://i.ebayimg.com/images/g/AZ0AAeSwRDdpBdPt/s-l1600.jpg",
+  "firstSeen": "2026-02-08",
+  "goneOn": "2026-12-20",
+  "days": 315
  }
 ]

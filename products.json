@@ -2,7 +2,7 @@
  "shop": "Les Dinedourelles",
  "seller": "lesdinedourelles",
  "storeUrl": "https://www.ebay.fr/str/lesdinedourelles",
- "updated": "2026-12-20T05:11:52+00:00",
+ "updated": "2026-12-20T12:29:00+00:00",
  "cat_en": {
   "1ère guerre mondiale 14-18": "World War I, 1914–1918",
   "Absinthe, cuillère": "Absinthe, spoon",
@@ -4480,41 +4480,6 @@
    "page": "objet/bougeoir-en-verre-scandinave-annees-70-257330341231.html"
   },
   {
-   "id": "257330340239",
-   "title": "Paire de candélabres en Bronze doré",
-   "price": 490.0,
-   "currency": "EUR",
-   "condition": "",
-   "category": "Art",
-   "subcategory": "Objets du XIXe et avant",
-   "images": [
-    "https://i.ebayimg.com/images/g/AZ0AAeSwRDdpBdPt/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/d~oAAeSw0wJpBdPt/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/MFcAAeSwNaJpBdPt/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/D7cAAeSw3Q9pBdPt/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/emoAAeSwX3xpBdPu/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/BxcAAeSw9oRpBdPu/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/TB0AAeSwiwxpBdPu/s-l1600.jpg"
-   ],
-   "url": "https://www.ebay.fr/itm/257330340239?hash=item3bea15618f:g:AZ0AAeSwRDdpBdPt",
-   "location": "FR",
-   "listed": "2026-02-08T16:45:01.000Z",
-   "firstSeen": "2026-02-08",
-   "aspects": [
-    [
-     "Matière",
-     "Bronze"
-    ]
-   ],
-   "description": "Paire de candélabres 4 feux en Bronze doré fin 19eme en très bon état. Poids : 6 kilos la paire Dimensions : 47*23*23cm",
-   "title_en": "Pair of gilded bronze candelabra",
-   "description_en": "Pair of 4-light candelabras in gilded bronze from the late 19th century, in very good condition. Weight: 6 kilograms per pair. Dimensions: 47 × 23 × 23 cm",
-   "tr_src": "25adeb62fe53",
-   "cat": "Luminaires et bougeoirs",
-   "sub": "Bougeoirs et candélabres",
-   "page": "objet/paire-de-candelabres-en-bronze-dore-257330340239.html"
-  },
-  {
    "id": "257330338759",
    "title": "Petit miroir à pied marocain",
    "price": 99.0,
@@ -5265,6 +5230,39 @@
    "cat": "Verre et cristal",
    "sub": "Carafes, flacons et verres",
    "page": "objet/paire-de-vases-en-verre-rose-et-doree-257305148864.html"
+  },
+  {
+   "id": "257305147982",
+   "title": "Moule en céramique ancien",
+   "price": 65.0,
+   "currency": "EUR",
+   "condition": "",
+   "category": "Art",
+   "subcategory": "Objets du XXe, récents",
+   "images": [
+    "https://i.ebayimg.com/images/g/02wAAeSwPvRpFecY/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/9~EAAeSwFVFpFecZ/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/6XwAAeSwTllpFecY/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/aYcAAeSw1V5pFecX/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/iPMAAeSw71lpFecZ/s-l1600.jpg"
+   ],
+   "url": "https://www.ebay.fr/itm/257305147982?hash=item3be894fa4e:g:02wAAeSwPvRpFecY",
+   "location": "FR",
+   "listed": "2026-01-27T17:30:01.000Z",
+   "firstSeen": "2026-01-27",
+   "aspects": [
+    [
+     "Matière",
+     "Céramique"
+    ]
+   ],
+   "description": "Moule en céramique ancien en parfait état. Représentation d’un arbre et deux oiseaux. Poids 1 kilo Dimension27*20*6cm",
+   "title_en": "Antique ceramic mold",
+   "description_en": "Antique ceramic mold in perfect condition. Depicts a tree and two birds. Weight: 1 kilo. Dimensions: 27 × 20 × 6 cm",
+   "tr_src": "6b70bf5f732b",
+   "cat": "Arts de la table",
+   "sub": "Ustensiles et vaisselle anciens",
+   "page": "objet/moule-en-ceramique-ancien-257305147982.html"
   },
   {
    "id": "257305147468",
