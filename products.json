@@ -2,7 +2,7 @@
  "shop": "Les Dinedourelles",
  "seller": "lesdinedourelles",
  "storeUrl": "https://www.ebay.fr/str/lesdinedourelles",
- "updated": "2026-12-20T21:42:19+00:00",
+ "updated": "2026-12-21T05:48:55+00:00",
  "cat_en": {
   "1ère guerre mondiale 14-18": "World War I, 1914–1918",
   "Absinthe, cuillère": "Absinthe, spoon",
@@ -7998,6 +7998,45 @@
    "page": "objet/miroir-a-parcloses-en-laiton-257146569156.html"
   },
   {
+   "id": "257146569623",
+   "title": "Miroir en plâtre polychrome, Art Nouveau signé Joliveaux",
+   "price": 490.0,
+   "currency": "EUR",
+   "condition": "",
+   "category": "Art",
+   "subcategory": "Sculptures, statues",
+   "images": [
+    "https://i.ebayimg.com/images/g/KQEAAeSwEnNom1wS/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/rKEAAeSwmQRom1wS/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/IPoAAeSwPu5om1wR/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/8aAAAeSwEUVom1wS/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/usEAAeSwaNlom1wS/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/aO8AAeSwDGBom1wS/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/7J4AAeSwZYRom1wS/s-l1600.jpg"
+   ],
+   "url": "https://www.ebay.fr/itm/257146569623?hash=item3bdf214397:g:KQEAAeSwEnNom1wS",
+   "location": "FR",
+   "listed": "2025-10-11T16:00:01.000Z",
+   "firstSeen": "2025-10-11",
+   "aspects": [
+    [
+     "Matière",
+     "Plâtre"
+    ],
+    [
+     "Caractéristiques",
+     "Signée"
+    ]
+   ],
+   "description": "Miroir en plâtre polychrome, Art Nouveau signé Joliveaux. En bel état général. Dimensions 52*38*17cm Poids : 9 kilos",
+   "title_en": "Polychrome plaster mirror, Art Nouveau, signed Joliveaux",
+   "description_en": "Polychrome plaster mirror, Art Nouveau, signed Joliveaux. In good overall condition. Dimensions: 52 x 38 x 17 cm. Weight: 9 kilograms",
+   "tr_src": "bca1563ca2f1",
+   "cat": "Mobilier et décoration",
+   "sub": "Miroirs",
+   "page": "objet/miroir-en-platre-polychrome-art-nouveau-signe-joliveaux-257146569623.html"
+  },
+  {
    "id": "257146568064",
    "title": "Sculpture bronze Malienne",
    "price": 175.0,
@@ -8037,45 +8076,6 @@
    "cat": "Arts d'Afrique",
    "sub": "Statues et fétiches",
    "page": "objet/sculpture-bronze-malienne-257146568064.html"
-  },
-  {
-   "id": "257146569623",
-   "title": "Miroir en plâtre polychrome, Art Nouveau signé Joliveaux",
-   "price": 490.0,
-   "currency": "EUR",
-   "condition": "",
-   "category": "Art",
-   "subcategory": "Sculptures, statues",
-   "images": [
-    "https://i.ebayimg.com/images/g/KQEAAeSwEnNom1wS/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/rKEAAeSwmQRom1wS/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/IPoAAeSwPu5om1wR/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/8aAAAeSwEUVom1wS/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/usEAAeSwaNlom1wS/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/aO8AAeSwDGBom1wS/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/7J4AAeSwZYRom1wS/s-l1600.jpg"
-   ],
-   "url": "https://www.ebay.fr/itm/257146569623?hash=item3bdf214397:g:KQEAAeSwEnNom1wS",
-   "location": "FR",
-   "listed": "2025-10-11T16:00:01.000Z",
-   "firstSeen": "2025-10-11",
-   "aspects": [
-    [
-     "Matière",
-     "Plâtre"
-    ],
-    [
-     "Caractéristiques",
-     "Signée"
-    ]
-   ],
-   "description": "Miroir en plâtre polychrome, Art Nouveau signé Joliveaux. En bel état général. Dimensions 52*38*17cm Poids : 9 kilos",
-   "title_en": "Polychrome plaster mirror, Art Nouveau, signed Joliveaux",
-   "description_en": "Polychrome plaster mirror, Art Nouveau, signed Joliveaux. In good overall condition. Dimensions: 52 x 38 x 17 cm. Weight: 9 kilograms",
-   "tr_src": "bca1563ca2f1",
-   "cat": "Mobilier et décoration",
-   "sub": "Miroirs",
-   "page": "objet/miroir-en-platre-polychrome-art-nouveau-signe-joliveaux-257146569623.html"
   },
   {
    "id": "257146567191",
@@ -9024,44 +9024,6 @@
    "page": "objet/paniere-a-fruit-palette-de-peinture-257100837958.html"
   },
   {
-   "id": "257100834437",
-   "title": "Paire de buste en porcelaine vintage",
-   "price": 169.0,
-   "currency": "EUR",
-   "condition": "",
-   "category": "Art",
-   "subcategory": "Sculptures, statues",
-   "images": [
-    "https://i.ebayimg.com/images/g/3MUAAeSw4KVolxPz/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/EWcAAeSwt81olxPy/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/2XwAAeSwcdlolxPy/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/A9sAAeSwPyZolxPx/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/kxcAAeSw6c9olxP0/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/NmcAAeSwbixolxP0/s-l1600.jpg"
-   ],
-   "url": "https://www.ebay.fr/itm/257100834437?hash=item3bdc676685:g:3MUAAeSw4KVolxPz",
-   "location": "FR",
-   "listed": "2025-09-10T16:45:01.000Z",
-   "firstSeen": "2025-09-10",
-   "aspects": [
-    [
-     "Matière",
-     "Porcelaine"
-    ],
-    [
-     "Thème",
-     "Buste"
-    ]
-   ],
-   "description": "Paire de buste en porcelaine vintage représentant une femme habillée en rose avec son éventail. Poids : 2,1 kilos la paire Dimensions : 24*13*12cm",
-   "title_en": "Pair of vintage porcelain busts",
-   "description_en": "Pair of vintage porcelain busts depicting a woman dressed in pink holding a fan. Weight: 2.1 kilograms per pair. Dimensions: 24 × 13 × 12 cm",
-   "tr_src": "80ae79a3d11b",
-   "cat": "Céramique et faïence",
-   "sub": "Faïence et porcelaine",
-   "page": "objet/paire-de-buste-en-porcelaine-vintage-257100834437.html"
-  },
-  {
    "id": "257100836044",
    "title": "Boîte à Bijoux asiatique ancienne",
    "price": 285.0,
@@ -9099,6 +9061,44 @@
    "cat": "Asie et Orient",
    "sub": "Asie du Sud-Est et Océanie",
    "page": "objet/boite-a-bijoux-asiatique-ancienne-257100836044.html"
+  },
+  {
+   "id": "257100834437",
+   "title": "Paire de buste en porcelaine vintage",
+   "price": 169.0,
+   "currency": "EUR",
+   "condition": "",
+   "category": "Art",
+   "subcategory": "Sculptures, statues",
+   "images": [
+    "https://i.ebayimg.com/images/g/3MUAAeSw4KVolxPz/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/EWcAAeSwt81olxPy/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/2XwAAeSwcdlolxPy/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/A9sAAeSwPyZolxPx/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/kxcAAeSw6c9olxP0/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/NmcAAeSwbixolxP0/s-l1600.jpg"
+   ],
+   "url": "https://www.ebay.fr/itm/257100834437?hash=item3bdc676685:g:3MUAAeSw4KVolxPz",
+   "location": "FR",
+   "listed": "2025-09-10T16:45:01.000Z",
+   "firstSeen": "2025-09-10",
+   "aspects": [
+    [
+     "Matière",
+     "Porcelaine"
+    ],
+    [
+     "Thème",
+     "Buste"
+    ]
+   ],
+   "description": "Paire de buste en porcelaine vintage représentant une femme habillée en rose avec son éventail. Poids : 2,1 kilos la paire Dimensions : 24*13*12cm",
+   "title_en": "Pair of vintage porcelain busts",
+   "description_en": "Pair of vintage porcelain busts depicting a woman dressed in pink holding a fan. Weight: 2.1 kilograms per pair. Dimensions: 24 × 13 × 12 cm",
+   "tr_src": "80ae79a3d11b",
+   "cat": "Céramique et faïence",
+   "sub": "Faïence et porcelaine",
+   "page": "objet/paire-de-buste-en-porcelaine-vintage-257100834437.html"
   },
   {
    "id": "257100837729",
