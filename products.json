@@ -2,7 +2,7 @@
  "shop": "Les Dinedourelles",
  "seller": "lesdinedourelles",
  "storeUrl": "https://www.ebay.fr/str/lesdinedourelles",
- "updated": "2026-12-21T15:37:36+00:00",
+ "updated": "2026-12-22T00:43:50+00:00",
  "cat_en": {
   "1ère guerre mondiale 14-18": "World War I, 1914–1918",
   "Absinthe, cuillère": "Absinthe, spoon",
@@ -8752,6 +8752,39 @@
    "page": "objet/ancienne-statuette-de-fertilite-en-bois-257112272167.html"
   },
   {
+   "id": "257112271437",
+   "title": "Ancienne lampe à huile Indienne",
+   "price": 89.0,
+   "currency": "EUR",
+   "condition": "",
+   "category": "Art",
+   "subcategory": "Objets du XIXe et avant",
+   "images": [
+    "https://i.ebayimg.com/images/g/xe0AAeSwb7Jopfzq/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/02AAAeSwm75opfzq/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/V48AAeSwhbVopfzq/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/tgIAAeSwvg9opfzt/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/VQkAAeSw43popfzq/s-l1600.jpg"
+   ],
+   "url": "https://www.ebay.fr/itm/257112271437?hash=item3bdd15ea4d:g:xe0AAeSwb7Jopfzq",
+   "location": "FR",
+   "listed": "2025-09-19T16:45:01.000Z",
+   "firstSeen": "2025-09-19",
+   "aspects": [
+    [
+     "Origine",
+     "Moyen-Orient"
+    ]
+   ],
+   "description": "Ancienne lampe à huile indienne avec 5 sorties et à décor de félin, très belle patine. Poids 750 grammes Dimensions 14*16*16cm",
+   "title_en": "Antique Indian oil lamp",
+   "description_en": "Antique Indian oil lamp with 5 spouts and a feline design, featuring a beautiful patina. Weight: 750 grams. Dimensions: 14 x 16 x 16 cm",
+   "tr_src": "0a5d8e0a5a93",
+   "cat": "Luminaires et bougeoirs",
+   "sub": "Lampes",
+   "page": "objet/ancienne-lampe-a-huile-indienne-257112271437.html"
+  },
+  {
    "id": "257112271927",
    "title": "Paire de vases bleu en verre",
    "price": 299.0,
@@ -8787,39 +8820,6 @@
    "cat": "Verre et cristal",
    "sub": "Carafes, flacons et verres",
    "page": "objet/paire-de-vases-bleu-en-verre-257112271927.html"
-  },
-  {
-   "id": "257112271437",
-   "title": "Ancienne lampe à huile Indienne",
-   "price": 89.0,
-   "currency": "EUR",
-   "condition": "",
-   "category": "Art",
-   "subcategory": "Objets du XIXe et avant",
-   "images": [
-    "https://i.ebayimg.com/images/g/xe0AAeSwb7Jopfzq/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/02AAAeSwm75opfzq/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/V48AAeSwhbVopfzq/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/tgIAAeSwvg9opfzt/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/VQkAAeSw43popfzq/s-l1600.jpg"
-   ],
-   "url": "https://www.ebay.fr/itm/257112271437?hash=item3bdd15ea4d:g:xe0AAeSwb7Jopfzq",
-   "location": "FR",
-   "listed": "2025-09-19T16:45:01.000Z",
-   "firstSeen": "2025-09-19",
-   "aspects": [
-    [
-     "Origine",
-     "Moyen-Orient"
-    ]
-   ],
-   "description": "Ancienne lampe à huile indienne avec 5 sorties et à décor de félin, très belle patine. Poids 750 grammes Dimensions 14*16*16cm",
-   "title_en": "Antique Indian oil lamp",
-   "description_en": "Antique Indian oil lamp with 5 spouts and a feline design, featuring a beautiful patina. Weight: 750 grams. Dimensions: 14 x 16 x 16 cm",
-   "tr_src": "0a5d8e0a5a93",
-   "cat": "Luminaires et bougeoirs",
-   "sub": "Lampes",
-   "page": "objet/ancienne-lampe-a-huile-indienne-257112271437.html"
   },
   {
    "id": "257112271035",
