@@ -1132,5 +1132,19 @@
   "firstSeen": "2026-02-08",
   "goneOn": "2026-12-20",
   "days": 315
+ },
+ {
+  "id": "255418019349",
+  "title": "Masque Ethnique CHOKWE XXème",
+  "price": 350.0,
+  "currency": "EUR",
+  "category": "Art",
+  "subcategory": "Arts, objets ethniques",
+  "cat": "Arts d'Afrique",
+  "sub": "Masques",
+  "image": "https://i.ebayimg.com/images/g/FKoAAOSwpYNiIjYa/s-l1600.jpg",
+  "firstSeen": "2022-03-04",
+  "goneOn": "2026-12-26",
+  "days": 1758
  }
 ]
