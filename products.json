@@ -2,7 +2,7 @@
  "shop": "Les Dinedourelles",
  "seller": "lesdinedourelles",
  "storeUrl": "https://www.ebay.fr/str/lesdinedourelles",
- "updated": "2026-12-26T13:18:02+00:00",
+ "updated": "2026-12-26T21:57:34+00:00",
  "cat_en": {
   "1ère guerre mondiale 14-18": "World War I, 1914–1918",
   "Absinthe, cuillère": "Absinthe, spoon",
@@ -7998,6 +7998,45 @@
    "page": "objet/miroir-a-parcloses-en-laiton-257146569156.html"
   },
   {
+   "id": "257146569623",
+   "title": "Miroir en plâtre polychrome, Art Nouveau signé Joliveaux",
+   "price": 490.0,
+   "currency": "EUR",
+   "condition": "",
+   "category": "Art",
+   "subcategory": "Sculptures, statues",
+   "images": [
+    "https://i.ebayimg.com/images/g/KQEAAeSwEnNom1wS/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/rKEAAeSwmQRom1wS/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/IPoAAeSwPu5om1wR/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/8aAAAeSwEUVom1wS/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/usEAAeSwaNlom1wS/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/aO8AAeSwDGBom1wS/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/7J4AAeSwZYRom1wS/s-l1600.jpg"
+   ],
+   "url": "https://www.ebay.fr/itm/257146569623?hash=item3bdf214397:g:KQEAAeSwEnNom1wS",
+   "location": "FR",
+   "listed": "2025-10-11T16:00:01.000Z",
+   "firstSeen": "2025-10-11",
+   "aspects": [
+    [
+     "Matière",
+     "Plâtre"
+    ],
+    [
+     "Caractéristiques",
+     "Signée"
+    ]
+   ],
+   "description": "Miroir en plâtre polychrome, Art Nouveau signé Joliveaux. En bel état général. Dimensions 52*38*17cm Poids : 9 kilos",
+   "title_en": "Polychrome plaster mirror, Art Nouveau, signed Joliveaux",
+   "description_en": "Polychrome plaster mirror, Art Nouveau, signed Joliveaux. In good overall condition. Dimensions: 52 x 38 x 17 cm. Weight: 9 kilograms",
+   "tr_src": "bca1563ca2f1",
+   "cat": "Mobilier et décoration",
+   "sub": "Miroirs",
+   "page": "objet/miroir-en-platre-polychrome-art-nouveau-signe-joliveaux-257146569623.html"
+  },
+  {
    "id": "257146568064",
    "title": "Sculpture bronze Malienne",
    "price": 175.0,
@@ -8037,45 +8076,6 @@
    "cat": "Arts d'Afrique",
    "sub": "Statues et fétiches",
    "page": "objet/sculpture-bronze-malienne-257146568064.html"
-  },
-  {
-   "id": "257146569623",
-   "title": "Miroir en plâtre polychrome, Art Nouveau signé Joliveaux",
-   "price": 490.0,
-   "currency": "EUR",
-   "condition": "",
-   "category": "Art",
-   "subcategory": "Sculptures, statues",
-   "images": [
-    "https://i.ebayimg.com/images/g/KQEAAeSwEnNom1wS/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/rKEAAeSwmQRom1wS/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/IPoAAeSwPu5om1wR/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/8aAAAeSwEUVom1wS/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/usEAAeSwaNlom1wS/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/aO8AAeSwDGBom1wS/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/7J4AAeSwZYRom1wS/s-l1600.jpg"
-   ],
-   "url": "https://www.ebay.fr/itm/257146569623?hash=item3bdf214397:g:KQEAAeSwEnNom1wS",
-   "location": "FR",
-   "listed": "2025-10-11T16:00:01.000Z",
-   "firstSeen": "2025-10-11",
-   "aspects": [
-    [
-     "Matière",
-     "Plâtre"
-    ],
-    [
-     "Caractéristiques",
-     "Signée"
-    ]
-   ],
-   "description": "Miroir en plâtre polychrome, Art Nouveau signé Joliveaux. En bel état général. Dimensions 52*38*17cm Poids : 9 kilos",
-   "title_en": "Polychrome plaster mirror, Art Nouveau, signed Joliveaux",
-   "description_en": "Polychrome plaster mirror, Art Nouveau, signed Joliveaux. In good overall condition. Dimensions: 52 x 38 x 17 cm. Weight: 9 kilograms",
-   "tr_src": "bca1563ca2f1",
-   "cat": "Mobilier et décoration",
-   "sub": "Miroirs",
-   "page": "objet/miroir-en-platre-polychrome-art-nouveau-signe-joliveaux-257146569623.html"
   },
   {
    "id": "257146567191",
@@ -11769,6 +11769,85 @@
    "cat": "Verre et cristal",
    "sub": "Art Déco et Art Nouveau",
    "page": "objet/plat-art-deco-verlys-256590634807.html"
+  },
+  {
+   "id": "255418019349",
+   "title": "Masque Ethnique CHOKWE XXème",
+   "price": 350.0,
+   "currency": "EUR",
+   "condition": "",
+   "category": "Art",
+   "subcategory": "Arts, objets ethniques",
+   "images": [
+    "https://i.ebayimg.com/images/g/FKoAAOSwpYNiIjYa/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/E10AAOSw8uNiIjYx/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/IHAAAOSwxKhiIjYz/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/Y44AAOSwwDtiIjYy/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/VYoAAOSwTmpiIjYw/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/rZsAAOSw~yViIjZf/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/99wAAOSwb5xiIjYu/s-l1600.jpg"
+   ],
+   "url": "https://www.ebay.fr/itm/255418019349?hash=item3b7819ae15:g:FKoAAOSwpYNiIjYa",
+   "location": "FR",
+   "listed": "2022-03-04T16:01:56.000Z",
+   "firstSeen": "2022-03-04",
+   "aspects": [
+    [
+     "Authenticité",
+     "Original"
+    ],
+    [
+     "Poids",
+     "1 kg"
+    ],
+    [
+     "Période",
+     "1900-1949"
+    ],
+    [
+     "Unité de mesure",
+     "kg"
+    ],
+    [
+     "Hauteur",
+     "25 cm"
+    ],
+    [
+     "Matière",
+     "Bois et fibres végétaies"
+    ],
+    [
+     "Longueur",
+     "21 cm"
+    ],
+    [
+     "Largeur",
+     "23 cm"
+    ],
+    [
+     "Marque",
+     "Chokwé RDC et Congo"
+    ],
+    [
+     "Type",
+     "Masque"
+    ],
+    [
+     "Origine",
+     "RDC, Congo"
+    ],
+    [
+     "Quantité unitaire",
+     "1"
+    ]
+   ],
+   "description": "Masque ethnique Chokwé origine RDC, Congo, bois et fibres végétales.",
+   "title_en": "CHOKWE Ethnic Mask, 20th Century",
+   "description_en": "Chokwé ethnic mask from the Democratic Republic of the Congo (DRC), made of wood and plant fibers.",
+   "tr_src": "2a27c0f03387",
+   "cat": "Arts d'Afrique",
+   "sub": "Masques",
+   "page": "objet/masque-ethnique-chokwe-xxeme-255418019349.html"
   },
   {
    "id": "255406554654",
