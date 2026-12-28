@@ -2,7 +2,7 @@
  "shop": "Les Dinedourelles",
  "seller": "lesdinedourelles",
  "storeUrl": "https://www.ebay.fr/str/lesdinedourelles",
- "updated": "2026-12-27T22:23:34+00:00",
+ "updated": "2026-12-28T06:49:24+00:00",
  "cat_en": {
   "1ère guerre mondiale 14-18": "World War I, 1914–1918",
   "Absinthe, cuillère": "Absinthe, spoon",
@@ -8752,6 +8752,43 @@
    "page": "objet/ancienne-statuette-de-fertilite-en-bois-257112272167.html"
   },
   {
+   "id": "257112271035",
+   "title": "Bronze Dogon, Mali 20eme",
+   "price": 195.0,
+   "currency": "EUR",
+   "condition": "",
+   "category": "Art",
+   "subcategory": "Arts, objets ethniques",
+   "images": [
+    "https://i.ebayimg.com/images/g/4JsAAeSw3mxopf65/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/YAsAAeSwjoVopf65/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/aOYAAeSwj~Fopf65/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/wbkAAeSwvSpopf65/s-l1600.jpg",
+    "https://i.ebayimg.com/images/g/-~kAAeSw7xBopf65/s-l1600.jpg"
+   ],
+   "url": "https://www.ebay.fr/itm/257112271035?hash=item3bdd15e8bb:g:4JsAAeSw3mxopf65",
+   "location": "FR",
+   "listed": "2025-09-19T16:45:01.000Z",
+   "firstSeen": "2025-09-19",
+   "aspects": [
+    [
+     "Pays d'origine",
+     "Mali"
+    ],
+    [
+     "Matière",
+     "Bronze"
+    ]
+   ],
+   "description": "Bronze animalier Dogon, Mali 20eme en parfait état. Il représente un buffle et ses pique-boeufs, réalisé avec la technique de la cire perdue par les artisans Dogons dans le Nord du Mali. Poids : 2,3 kilos Dimensions : 18*30*8cm",
+   "title_en": "Dogon Bronze, Mali, 20th century",
+   "description_en": "20th-century Dogon animal bronze from Mali, in perfect condition. It depicts a buffalo and its herdsmen, crafted using the lost-wax technique by Dogon artisans in northern Mali. Weight: 2.3 kilograms. Dimensions: 18 × 30 × 8 cm",
+   "tr_src": "25364b666e0e",
+   "cat": "Arts d'Afrique",
+   "sub": "Statues et fétiches",
+   "page": "objet/bronze-dogon-mali-20eme-257112271035.html"
+  },
+  {
    "id": "257112271927",
    "title": "Paire de vases bleu en verre",
    "price": 299.0,
@@ -8820,43 +8857,6 @@
    "cat": "Luminaires et bougeoirs",
    "sub": "Lampes",
    "page": "objet/ancienne-lampe-a-huile-indienne-257112271437.html"
-  },
-  {
-   "id": "257112271035",
-   "title": "Bronze Dogon, Mali 20eme",
-   "price": 195.0,
-   "currency": "EUR",
-   "condition": "",
-   "category": "Art",
-   "subcategory": "Arts, objets ethniques",
-   "images": [
-    "https://i.ebayimg.com/images/g/4JsAAeSw3mxopf65/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/YAsAAeSwjoVopf65/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/aOYAAeSwj~Fopf65/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/wbkAAeSwvSpopf65/s-l1600.jpg",
-    "https://i.ebayimg.com/images/g/-~kAAeSw7xBopf65/s-l1600.jpg"
-   ],
-   "url": "https://www.ebay.fr/itm/257112271035?hash=item3bdd15e8bb:g:4JsAAeSw3mxopf65",
-   "location": "FR",
-   "listed": "2025-09-19T16:45:01.000Z",
-   "firstSeen": "2025-09-19",
-   "aspects": [
-    [
-     "Pays d'origine",
-     "Mali"
-    ],
-    [
-     "Matière",
-     "Bronze"
-    ]
-   ],
-   "description": "Bronze animalier Dogon, Mali 20eme en parfait état. Il représente un buffle et ses pique-boeufs, réalisé avec la technique de la cire perdue par les artisans Dogons dans le Nord du Mali. Poids : 2,3 kilos Dimensions : 18*30*8cm",
-   "title_en": "Dogon Bronze, Mali, 20th century",
-   "description_en": "20th-century Dogon animal bronze from Mali, in perfect condition. It depicts a buffalo and its herdsmen, crafted using the lost-wax technique by Dogon artisans in northern Mali. Weight: 2.3 kilograms. Dimensions: 18 × 30 × 8 cm",
-   "tr_src": "25364b666e0e",
-   "cat": "Arts d'Afrique",
-   "sub": "Statues et fétiches",
-   "page": "objet/bronze-dogon-mali-20eme-257112271035.html"
   },
   {
    "id": "257112268588",
